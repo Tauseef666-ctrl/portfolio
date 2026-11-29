@@ -119,6 +119,11 @@ export const tools = [
   "Expo",
   "Tailwind CSS",
   "Android SDK",
+  "Kotlin Multiplatform",
+  "Compose Multiplatform",
+  "Jetpack Compose",
+  "Node.js",
+  "Express",
   "Three.js",
   "Framer Motion",
   "MediaPipe",
@@ -331,6 +336,60 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "np-desktop",
+    name: "NP Desktop",
+    tagline: "Free, open-source streaming client for Windows, Linux and Android TV — YouTube and more, no ads, no account.",
+    description:
+      "A rebuilt, desktop-first fork of NewPipe built with Kotlin Multiplatform and Compose. NP Desktop plays video and audio from YouTube, YouTube Music, SoundCloud, PeerTube, Bandcamp and more — with no ads, no tracking and no account. It ships a glassmorphism UI, D-pad navigation for Android TV, downloads, watch history, a mini-player and an in-process SABR media relay.",
+    technologies: ["Kotlin Multiplatform", "Compose Multiplatform", "libVLC", "Android TV"],
+    contribution:
+      "Author and developer of the desktop and Android TV rebuild — built on the open-source NewPipe core and extractor, with credit to the NewPipe team.",
+    status: "Open Source",
+    github: "https://github.com/Tauseef666-ctrl/NP-Desktop",
+    demo: "",
+    accent: "#ef4444",
+  },
+  {
+    id: "trashpanda",
+    name: "Trashpanda",
+    tagline: "Windows cleaner for the AI-agent era — scans, explains and safely clears developer junk. Leaves your files alone.",
+    description:
+      "A local-first Windows cleaner that targets what Storage Sense ignores: AI-agent session databases, duplicate CLI installs, npm/Gradle/pip caches, bundled browsers and stale build outputs. Every item is explained in plain language and risk-coded, scans are read-only by default, and deletions go to the Recycle Bin with a receipt you can undo.",
+    technologies: ["Kotlin", "Compose Desktop", "Windows"],
+    contribution: "Author and developer of the project.",
+    status: "Open Source",
+    github: "https://github.com/Tauseef666-ctrl/Trashpanda",
+    demo: "",
+    accent: "#f59e0b",
+  },
+  {
+    id: "devflow-ai",
+    name: "DevFlow AI",
+    tagline: "Release-readiness and maintenance assistant built for the IBM Bob 2.0 Hackathon — five analysis modules, one prioritised action plan.",
+    description:
+      "DevFlow AI replaces a seven-step manual release checklist with one automated workflow. Five analysis modules — code health, tests, documentation, configuration and build readiness — run in sequence, and their findings are deduplicated, severity-ranked and turned into a prioritised action plan and Release Readiness Report. It executes real npm install and test commands and reports measured timings, not estimates.",
+    technologies: ["Node.js", "Express", "React", "Vite", "IBM Bob"],
+    contribution:
+      "Built during the IBM Bob 2.0 Hackathon using IBM Bob plan and agent modes with parallel subagents.",
+    status: "Live",
+    github: "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
+    demo: "https://ibm-bob-devflow-tauseef666-ctrls-projects.vercel.app/",
+    accent: "#818cf8",
+  },
+  {
+    id: "chrono-study",
+    name: "Chrono Study",
+    tagline: "Native Android study clock, screensaver and focus timer that turns every session into a real, persistent study record.",
+    description:
+      "Chrono Study turns an Android phone into a distraction-free study instrument: a landscape digital clock and screensaver on the desk, and a complete study system when picked up. Built natively with Kotlin, Jetpack Compose and Material 3, it combines subjects and chapters, Pomodoro and custom focus timers, a daily planner, analytics and exam prep — fully offline, with every statistic derived from a local Room database.",
+    technologies: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Android"],
+    contribution: "Author and developer of the project.",
+    status: "In Development",
+    github: "https://github.com/Tauseef666-ctrl/Chrono-study",
+    demo: "",
+    accent: "#38bdf8",
+  },
+  {
     id: "space-research",
     name: "Space Research Platform",
     tagline: "Interactive 3D platform to explore the solar system, exoplanets, asteroids and NASA research data.",
@@ -528,14 +587,14 @@ export const projects: Project[] = [
   {
     id: "portfolio",
     name: "This Portfolio",
-    tagline: "An interactive 3D representation of my perspective on technology.",
+    tagline: "A cinematic, scroll-driven portfolio built as a continuous film — every section is an act.",
     description:
-      "A fully interactive, 3D portfolio built to feel like a continuous digital environment rather than a static page — featuring a live 3D orb, scroll-driven sections and cinematic transitions.",
-    technologies: ["React", "TypeScript", "Three.js", "React Three Fiber", "Framer Motion", "Lenis"],
-    contribution: "Concept, design, development and 3D interactions — all built by me.",
+      "A scroll-driven cinematic portfolio built to feel like a film rather than a static page. Frame-sequence scrubbing, magnetic typography, a comet cursor and GSAP-powered acts present projects, certificates, skills and the learning journey as one continuous experience.",
+    technologies: ["React", "TypeScript", "GSAP", "Lenis", "Framer Motion"],
+    contribution: "Concept, design, development and motion design — all built by me.",
     status: "Published",
-    github: "https://github.com/Tauseef666-ctrl",
-    demo: "",
+    github: "https://github.com/Tauseef666-ctrl/portfolio",
+    demo: "https://tauseef-khan.is-a.dev/",
     accent: "#34d399",
   },
 ];
@@ -734,7 +793,7 @@ export const certificates: Certificate[] = [
 export const achievements = [
   {
     title: "Open Source Projects",
-    hint: "15+ projects published — Noorul Quran, B.Sc Companion, CAT PREP, CyberSec Hub, Luna AI, EduPath AI and more.",
+    hint: "20 projects published — NP Desktop, Trashpanda, Chrono Study, Noorul Quran, B.Sc Companion, CAT PREP, CyberSec Hub, Luna AI, EduPath AI and more.",
     filled: true,
   },
   {
