@@ -3,8 +3,12 @@ import { useReducedMotion } from "../../hooks/useReducedMotion";
 
 /**
  * Fixed, evolving background that belongs to the film's world:
- * warm dark base + aurora glows tinted by the on-screen frame hue,
- * moving gently with scroll progress. Grain + vignette on top.
+ * warm dark base + slow aurora glows that drift with scroll progress.
+ * Grain + vignette on top.
+ *
+ * Performance: the scroll-progress bar is written directly on its own element
+ * (never through a root CSS variable, which would invalidate the whole page).
+ * The aurora drift is capped at 20fps because it is intentionally slow.
  */
 export function Atmosphere() {
   const reduced = useReducedMotion();
@@ -16,15 +20,20 @@ export function Atmosphere() {
     const a1 = a1Ref.current;
     const a2 = a2Ref.current;
     const a3 = a3Ref.current;
+    const bar = document.querySelector<HTMLElement>(".scroll-progress");
+    let lastProgress = -1;
 
     const setProgress = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
-      document.documentElement.style.setProperty("--scroll-progress", String(p));
+      if (Math.abs(p - lastProgress) < 0.0002) return p;
+      lastProgress = p;
+      if (bar) bar.style.transform = `scaleX(${p})`;
+      return p;
     };
 
     // Reduced motion: the auroras stay put, so just keep the scroll-progress
-    // bar in sync on the rare scroll/resize events — no animation loop.
+    // bar in sync on scroll/resize — no animation loop.
     if (reduced) {
       setProgress();
       window.addEventListener("scroll", setProgress, { passive: true });
@@ -35,24 +44,20 @@ export function Atmosphere() {
       };
     }
 
-    // Animated backdrop. ONE rAF source writes both the scroll-progress var and
-    // the aurora transforms, capped at ~30fps. The drift is so slow that every
-    // other frame is visually identical, but it halves the continuous repaint
-    // of the three huge blur(90px) layers. Selected scroll is read live here.
+    // Animated backdrop. One rAF source writes the progress bar and the aurora
+    // transforms at 20fps — every other frame is visually identical and this
+    // keeps the huge blurred layers off the critical path.
     let raf = 0;
     let alive = true;
     let t = 0;
     let last = 0;
     const loop = (ts: number) => {
       if (!alive) return;
-      if (ts - last >= 32) {
+      if (ts - last >= 50) {
         const dt = ts - last;
         last = ts;
         t += dt * 0.00018;
-        const root = document.documentElement.style;
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
-        root.setProperty("--scroll-progress", String(p));
+        const p = setProgress();
         if (a1) {
           a1.style.transform = `translate(${p * 34}px, ${Math.sin(t) * 26}px) scale(${1 + Math.sin(t * 0.7) * 0.1})`;
           a1.style.opacity = String(0.8 + p * 0.25);

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { gsap, ScrollTrigger } from "../../lib/gsap";
 import { ACTS } from "../../data/acts";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
@@ -21,14 +21,6 @@ export function FilmExperience() {
   const rootRef = useRef<HTMLElement>(null);
   const scrubRef = useRef(0);
   const lastTickRef = useRef(-1);
-
-  const onHue = useCallback((h: number, s: number, l: number) => {
-    const root = rootRef.current;
-    if (!root) return;
-    root.style.setProperty("--frame-h", String(h));
-    root.style.setProperty("--frame-s", `${s}%`);
-    root.style.setProperty("--frame-l", `${l}%`);
-  }, []);
 
   useEffect(() => {
     const root = rootRef.current;
@@ -97,7 +89,7 @@ export function FilmExperience() {
         trigger: root,
         start: "top top",
         end: "bottom bottom",
-        scrub: 0.8,
+        scrub: 0.55,
         onUpdate: (self) => {
           scrubRef.current = self.progress;
           scanActiveAct();
@@ -130,7 +122,7 @@ export function FilmExperience() {
             trigger: root,
             start: "top top",
             end: "+=14%",
-            scrub: 0.6,
+            scrub: 0.5,
           },
         });
       }
@@ -147,7 +139,7 @@ export function FilmExperience() {
               trigger: el,
               start: "top bottom",
               end: "bottom top",
-              scrub: 1.1,
+              scrub: 0.8,
             },
           }
         );
@@ -166,7 +158,7 @@ export function FilmExperience() {
         aria-label="Continuous scroll portfolio — the animated character stays centre-stage while every section flows past it"
       >
         <div className="film-stage">
-          <SequenceCanvas progressRef={scrubRef} onHue={onHue} />
+          <SequenceCanvas progressRef={scrubRef} />
 
           <div className="film-vignette" aria-hidden="true" />
 

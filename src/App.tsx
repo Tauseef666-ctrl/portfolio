@@ -16,7 +16,7 @@ function Shell() {
 
   useEffect(() => {
     const lenis = new Lenis({
-      lerp: 0.068,
+      lerp: 0.09,
       smoothWheel: true,
       wheelMultiplier: 0.95,
       touchMultiplier: 1.2,
