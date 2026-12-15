@@ -1,70 +1,34 @@
-import { useEffect, useState } from "react";
-import { MotionConfig } from "framer-motion";
-import Lenis from "lenis";
-import { AppProvider } from "./context/app";
-import { useApp } from "./hooks/useApp";
-import { LoadingScreen } from "./components/effects/LoadingScreen";
-import { CustomCursor } from "./components/effects/CustomCursor";
-import { Atmosphere } from "./components/effects/Atmosphere";
-import { Navbar } from "./components/navigation/Navbar";
-import { FilmExperience } from "./components/experience/FilmExperience";
-import { Footer } from "./components/sections/Footer";
+import { BuildLog } from "./components/BuildLog";
+import { Capabilities } from "./components/Capabilities";
+import { Contact } from "./components/Contact";
+import { Credentials } from "./components/Credentials";
+import { Footer } from "./components/Footer";
+import { Header } from "./components/Header";
+import { Hero } from "./components/Hero";
+import { Languages } from "./components/Languages";
+import { MoreWork } from "./components/MoreWork";
+import { NewWork } from "./components/NewWork";
+import { SelectedWork } from "./components/SelectedWork";
 
-function Shell() {
-  const { lenisRef } = useApp();
-  const [ready, setReady] = useState(false);
-
-  useEffect(() => {
-    const lenis = new Lenis({
-      lerp: 0.09,
-      smoothWheel: true,
-      wheelMultiplier: 0.95,
-      touchMultiplier: 1.2,
-    });
-    lenisRef.current = lenis;
-    let raf = 0;
-    const loop = (time: number) => {
-      lenis.raf(time);
-      raf = requestAnimationFrame(loop);
-    };
-    raf = requestAnimationFrame(loop);
-    lenis.stop();
-
-    return () => {
-      cancelAnimationFrame(raf);
-      lenis.destroy();
-      lenisRef.current = null;
-    };
-  }, [lenisRef]);
-
-  useEffect(() => {
-    if (ready) lenisRef.current?.start();
-  }, [ready, lenisRef]);
-
+export default function App() {
   return (
     <>
       <a className="skip-link" href="#main">
         Skip to content
       </a>
-      {!ready && <LoadingScreen onDone={() => setReady(true)} />}
-      <CustomCursor />
-      <Atmosphere />
-
-      <Navbar />
+      <Header />
       <main id="main">
-        <FilmExperience />
+        <Hero />
+        <SelectedWork />
+        <NewWork />
+        <MoreWork />
+        <Capabilities />
+        <Languages />
+        <BuildLog />
+        <Credentials />
+        <Contact />
       </main>
       <Footer />
     </>
-  );
-}
-
-export default function App() {
-  return (
-    <MotionConfig reducedMotion="user">
-      <AppProvider>
-        <Shell />
-      </AppProvider>
-    </MotionConfig>
   );
 }
