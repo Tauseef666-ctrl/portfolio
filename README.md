@@ -1,72 +1,77 @@
-# Tauseef.Khan — Interactive 3D Portfolio
+# Tauseef Khan — Portfolio
 
-A premium, futuristic 3D portfolio built with React, TypeScript, Three.js (React Three Fiber), Framer Motion and Lenis.
+A warm, editorial portfolio for a full-stack developer, designer, and software tester. The site leads with shipped work, then newer builds, supporting projects, languages with evidence, a build log, and credentials.
+
+Live: **https://tauseef-khan.is-a.dev/**
+
+## Stack
+
+- React 19 + TypeScript
+- Vite 8
+- Hand-written CSS, native `<details>` interactions, no animation libraries
+- Self-hosted Newsreader, Inter, and IBM Plex Mono
 
 ## Run it
 
 ```bash
 npm install
-npm run dev      # dev server with hot reload
-npm run build    # production build → dist/
+npm run dev      # local dev server
+npm run build    # type-check and build to dist/
 npm run preview  # preview the production build
 npm run lint     # oxlint
 ```
 
-## Edit your content (no code knowledge needed)
+Node 20.19+ or 22.12+ is required by Vite 8.
 
-Almost all text, skills, projects and links live in **one file**:
+## Edit content
+
+All copy, project links, dates, certificates, and contact details live in one file:
 
 ```
 src/data/profile.ts
 ```
 
-| What you want to change            | Where in `src/data/profile.ts` |
-| ---------------------------------- | ------------------------------ |
-| Name, roles, hero intro            | `profile`                      |
-| "My Perspective" text              | `perspective`                  |
-| Skills & tool chips                | `skillGroups`, `tools`         |
-| Projects (name, desc, links…)      | `projects`                     |
-| Testing capabilities & demo bugs   | `testingCapabilities`, `testingDemos` |
-| AI interests                       | `aiInterests`                  |
-| About bio & interests              | `about`                        |
-| Learning journey stages            | `journey`                      |
-| Certifications / milestones        | `achievements`                 |
-| Email, GitHub, LinkedIn, socials   | `contact`                      |
+| What to change | Export |
+| --- | --- |
+| Name, role, hero intro, stats, contact | `site` |
+| Six flagship projects | `projects` |
+| New and in-development projects | `newProjects` |
+| Supporting project index | `supportingProjects` |
+| Capability groups and proof links | `capabilities` |
+| Languages and evidence | `languages` |
+| Build timeline and totals | `buildLog`, `buildStats` |
+| Certificates and documents | `certificates` |
+| Toolkit groups | `toolkit` |
+| Contact details | `contact` |
 
-Notes:
+Project screenshots live in `public/projects/`; certificate files live in `public/certificates/`. Paths in `profile.ts` are relative to the site root (for example `projects/np-desktop.webp`).
 
-- Leave a project's `github` / `demo` empty to hide its button.
-- Leave `contact.linkedin` empty until you add a real link — the site shows placeholder hints instead of fake data.
-- The achievement cards are placeholders — fill them in as you earn real certifications.
-
-## Deploy (GitHub Pages)
-
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds and deploys to GitHub Pages automatically. Live at:
+## Structure
 
 ```
-https://tauseef666-ctrl.github.io/portfolio/
-```
-
-First-time setup in the repo settings: **Settings → Pages → Source: "GitHub Actions"**.
-
-## Project structure
-
-```
+index.html                 SEO, Open Graph, font preloads, JSON-LD
+public/
+  certificates/            certificate documents
+  fonts/                   self-hosted WOFF2 files
+  projects/                project preview images
+  favicon.svg, og.png      identity and social preview
 src/
-  data/profile.ts          ← all editable content
-  context/                 ← app context (smooth-scroll provider)
-  hooks/                   ← touch / reduced-motion / lenis helpers
-  components/
-    effects/               ← loading screen, cursor, particle field
-    navigation/            ← navbar + scroll progress
-    sections/              ← one file per page section
-    three/                 ← WebGL (hero orb) & canvas (neural net)
-    ui/                    ← reusable pieces (tilt card, reveal, buttons)
-  index.css                ← global styles & design tokens
+  App.tsx                  page composition
+  components/              one component per section + shared cards
+  data/profile.ts          all editable content
+  index.css                design tokens, layout, responsive rules
+  lib/links.ts             external-link helpers
 ```
 
-## Performance & mobile
+## Deploy
 
-- The Three.js scene is code-split (loaded lazily) so it never blocks first paint.
-- Particles, neural-network nodes and the orb labels reduce automatically on touch devices.
-- `prefers-reduced-motion` is respected.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. The custom domain is configured through `public/CNAME`.
+
+Repository settings: **Settings → Pages → Source: GitHub Actions**.
+
+## Accuracy notes
+
+- NP Desktop is a rebuilt fork of NewPipe; the site credits NewPipe and the PipePipeExtractor fork.
+- DevFlow AI was a two-person hackathon build; the site credits Hifza Irfan for the frontend/UI.
+- No LinkedIn, résumé, education, location, or availability is shown because those details have not been supplied.
+- Project status and links in `profile.ts` reflect the public repositories at the time of writing.

@@ -598,9 +598,9 @@ export const toolkit = [
 export const buildLog = [
   {
     period: "Jul 2026",
-    title: "First learning tools",
+    title: "First projects, in public",
     body:
-      "Published Python Learn App, RopeTyper, Evolve, and CyberSec Hub — four learning projects in one month, from a gamified todo app to a 25-module cybersecurity course.",
+      "Published Python Learn App, RopeTyper, Evolve, and CyberSec Hub — four early projects in one month, from a gamified todo app to a 25-module cybersecurity course.",
     links: [
       { label: "Python Learn App", href: "https://github.com/Tauseef666-ctrl/python-learn-app" },
       { label: "RopeTyper", href: "https://github.com/Tauseef666-ctrl/ropetyper" },
