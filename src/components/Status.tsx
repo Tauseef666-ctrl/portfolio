@@ -4,6 +4,7 @@ const tone: Record<ProjectStatus, string> = {
   Live: "live",
   "Open source": "source",
   "In development": "progress",
+  "Paused": "paused",
   "Repository only": "muted",
 };
 

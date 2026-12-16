@@ -1,20 +1,52 @@
+import { useEffect, useRef } from "react";
 import { site } from "../data/profile";
 import { Mail } from "./Icons";
+import { ThemeToggle } from "./ThemeToggle";
 
 const nav = [
   { label: "Work", href: "#work" },
-  { label: "Skills", href: "#skills" },
+  { label: "Archive", href: "#archive" },
+  { label: "Services", href: "#services" },
   { label: "Build log", href: "#build-log" },
-  { label: "Credentials", href: "#credentials" },
+  { label: "About", href: "#about" },
 ];
 
 export function Header() {
+  const menu = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    const close = () => {
+      if (menu.current?.open) menu.current.open = false;
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Escape" || !menu.current?.open) return;
+      close();
+      menu.current.querySelector("summary")?.focus();
+    };
+    const onPointer = (event: Event) => {
+      if (menu.current?.open && !menu.current.contains(event.target as Node)) close();
+    };
+    const onNavigate = (event: Event) => {
+      if (event.target instanceof Element && menu.current?.contains(event.target)) close();
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("click", onPointer);
+    window.addEventListener("hashchange", onNavigate);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("click", onPointer);
+      window.removeEventListener("hashchange", onNavigate);
+    };
+  }, []);
+
   return (
     <header className="site-header">
       <div className="container header__inner">
         <a className="brand" href="#top" aria-label={`${site.name} — back to top`}>
           <span className="brand__name">{site.name}</span>
-          <span className="brand__sub">Portfolio · 2026</span>
+          <span className="brand__sub">Field notes · 2026</span>
         </a>
 
         <nav className="header__nav" aria-label="Primary">
@@ -25,12 +57,15 @@ export function Header() {
           ))}
         </nav>
 
-        <a className="header__cta" href={`mailto:${site.email}`}>
-          <Mail />
-          Email me
-        </a>
+        <div className="header__actions">
+          <ThemeToggle />
+          <a className="header__cta" href={`mailto:${site.email}`}>
+            <Mail />
+            Hire me
+          </a>
+        </div>
 
-        <details className="mobile-menu">
+        <details className="mobile-menu" ref={menu}>
           <summary>Menu</summary>
           <nav
             aria-label="Mobile"
@@ -43,7 +78,7 @@ export function Header() {
                 {item.label}
               </a>
             ))}
-            <a href={`mailto:${site.email}`}>Email me</a>
+            <a href={`mailto:${site.email}`}>Hire me — {site.email}</a>
           </nav>
         </details>
       </div>

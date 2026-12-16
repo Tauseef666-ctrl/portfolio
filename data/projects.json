@@ -1,0 +1,436 @@
+{
+  "generatedAt": "2026-12-15T19:28:13.519Z",
+  "note": "Curated project records for the portfolio. Featured work is hand-written; archive entries come from verified repository and project copy.",
+  "featured": [
+    {
+      "id": "space-research",
+      "name": "Space Research Platform",
+      "category": "Web · 3D · Research",
+      "year": "2026",
+      "status": "Live",
+      "summary": "Explore the solar system, moons, and an exoplanet archive in one interactive 3D field guide.",
+      "problem": "Space data is spread across fact sheets, mission archives, and exoplanet catalogues. Most of it is readable, but very little of it is explorable.",
+      "built": [
+        "A 3D solar system with eight planets and twelve moons",
+        "An exoplanet browser built around a NASA Exoplanet Archive–inspired dataset",
+        "A mission-control interface that keeps the 3D scene and the research data in one place"
+      ],
+      "role": "Concept, design, and development.",
+      "proof": [
+        "8 planets",
+        "12 moons",
+        "NASA planetary facts",
+        "Live 3D web app"
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Three.js",
+        "Vite"
+      ],
+      "links": {
+        "live": "https://planet-research.vercel.app/",
+        "code": "https://github.com/Tauseef666-ctrl/PLANET-RESEARCH"
+      },
+      "screenshot": "projects/screens/space-research.webp",
+      "screenshotAlt": "Planet Research home screen with the Explore menu open over a 3D solar-system scene",
+      "disclosure": "The exoplanet dataset is NASA Exoplanet Archive–inspired. Planetary facts and mission links point back to NASA sources."
+    },
+    {
+      "id": "cybersec-hub",
+      "name": "CyberSec Hub",
+      "category": "Web · Android · Desktop",
+      "year": "2026",
+      "status": "Live",
+      "summary": "A complete cybersecurity course that runs offline on an Android phone — lessons, labs, quizzes, and a terminal.",
+      "problem": "Cybersecurity courses usually assume a laptop, a fast connection, and a tab full of tools. A phone should be enough to start learning.",
+      "built": [
+        "7 tracks and 39 lessons across 25 sections",
+        "200 quiz questions with explanations and streak tracking",
+        "A sandboxed terminal and completion certificates",
+        "A 430 KB offline Android APK"
+      ],
+      "role": "Author, curriculum designer, and developer.",
+      "proof": [
+        "7 tracks",
+        "39 lessons",
+        "25 sections",
+        "200 quiz questions"
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Java",
+        "Android WebView"
+      ],
+      "links": {
+        "live": "https://cybersec-hub-website.netlify.app/",
+        "code": "https://github.com/Tauseef666-ctrl/cybersec-hub",
+        "release": "https://github.com/Tauseef666-ctrl/cybersec-hub/releases"
+      },
+      "screenshot": "projects/screens/cybersec-hub.webp",
+      "screenshotAlt": "CyberSec Hub course workspace with a module index and terminal panel",
+      "screenshotPhone": "projects/screens/cybersec-hub-phone.webp",
+      "screenshotPhoneAlt": "CyberSec Hub on a phone with the course home screen",
+      "disclosure": "The Android app wraps the offline web course in a Java WebView shell. The website and APK share the same curriculum."
+    },
+    {
+      "id": "noorul-quran",
+      "name": "Noorul Quran",
+      "category": "Web · Android · Quran",
+      "year": "2026",
+      "status": "Live",
+      "summary": "A calm Quran reader and listener with Arabic text, translations, tafsir, notes, and an offline Android build.",
+      "problem": "Reading, listening, translation, tafsir, and notes often live in separate apps. That breaks the reading flow.",
+      "built": [
+        "All 114 surahs with Uthmani text",
+        "20 translation editions and 6 tafsirs with attribution",
+        "Audio queue, bookmarks, notes, reading plans, and offline data",
+        "A Capacitor Android build from the same React codebase"
+      ],
+      "role": "Author and developer — product design, React frontend, offline data, and the Capacitor Android build.",
+      "proof": [
+        "114 surahs",
+        "20 translations",
+        "6 tafsirs",
+        "Offline-first"
+      ],
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS v4",
+        "Capacitor"
+      ],
+      "links": {
+        "live": "https://noorul-quran-iota.vercel.app/",
+        "code": "https://github.com/Tauseef666-ctrl/Noorul-Quran"
+      },
+      "screenshot": "projects/screens/noorul-quran.webp",
+      "screenshotAlt": "Noorul Quran reading app with a warm paper interface and Arabic text",
+      "screenshotPhone": "projects/screens/noorul-quran-phone.webp",
+      "screenshotPhoneAlt": "Noorul Quran home screen on a phone",
+      "disclosure": "Arabic text is served from a bundled, checksummed dataset. Translations and tafsirs are published editions with attribution."
+    },
+    {
+      "id": "python-learn-app",
+      "name": "Python Learn App",
+      "category": "Web · Android · Learning",
+      "year": "2026",
+      "status": "Open source",
+      "summary": "A 23-chapter Python course where the code actually runs — in the browser with Pyodide, or offline on Android.",
+      "problem": "Most beginner Python courses show a video and a blank editor. The learner watches the code but never runs it.",
+      "built": [
+        "23 chapters from the first print() to small projects",
+        "Real Python execution in the browser with Pyodide",
+        "XP, streaks, and chapter progress",
+        "A 5.5 MB offline Android APK"
+      ],
+      "role": "Author and developer.",
+      "proof": [
+        "23 chapters",
+        "Pyodide execution",
+        "5.5 MB APK",
+        "Offline"
+      ],
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Pyodide",
+        "Capacitor"
+      ],
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/python-learn-app",
+        "release": "https://github.com/Tauseef666-ctrl/python-learn-app/releases/tag/v1.0.0"
+      },
+      "theme": "python",
+      "disclosure": "There is no public web deployment. The browser build runs locally; the install path is the Android APK."
+    }
+  ],
+  "archive": [
+    {
+      "id": "np-desktop",
+      "name": "NP Desktop",
+      "category": "Open-source streaming client",
+      "focus": "Desktop",
+      "status": "Open source",
+      "note": "A free streaming client for Windows, Linux, and Android TV — no ads, no account, no tracking.",
+      "details": "Built as a rebuilt fork of NewPipe, NP Desktop carries the player to desktop and TV with Kotlin Multiplatform and Compose. An in-process SABR relay bridges YouTube's streaming protocol to libVLC. Subscriptions, history, and playback state stay on your machine.",
+      "role": "Maintainer of the desktop and TV fork — Compose UI, SABR relay integration, packaging, and releases. Built on NewPipe and a PipePipeExtractor fork.",
+      "proof": [
+        "Windows · Linux · Android TV",
+        "In-process SABR relay",
+        "v0.26.0 · five packages"
+      ],
+      "stack": "Kotlin Multiplatform · Compose Multiplatform · libVLC · Android TV",
+      "links": {
+        "live": "https://tauseef666-ctrl.github.io/NP-Desktop/",
+        "code": "https://github.com/Tauseef666-ctrl/NP-Desktop",
+        "release": "https://github.com/Tauseef666-ctrl/NP-Desktop/releases"
+      }
+    },
+    {
+      "id": "devflow-ai",
+      "name": "DevFlow AI",
+      "category": "AI release-readiness assistant",
+      "focus": "Web",
+      "status": "Live",
+      "note": "Turns a seven-step release checklist into one workflow with a prioritized action plan.",
+      "details": "Built for the IBM Bob 2.0 Hackathon. Five analysis modules — code health, tests, documentation, configuration, and build readiness — run in sequence. Findings are deduplicated, severity-ranked, and turned into a Release Readiness Report. A full run returns 21 findings in about 700 ms and reports real command timings.",
+      "role": "Team lead on a two-person hackathon build — architecture, analysis engine, IBM Bob workflow, integration, and final review. Frontend UI with Hifza Irfan.",
+      "proof": [
+        "5 analysis modules",
+        "21 findings in ~700 ms",
+        "Prioritized action plan"
+      ],
+      "stack": "Node.js · Express · React 18 · Vite · IBM Bob",
+      "links": {
+        "live": "https://ibm-bob-devflow-tauseef666-ctrls-projects.vercel.app/",
+        "code": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow"
+      }
+    },
+    {
+      "id": "trashpanda",
+      "name": "Trashpanda",
+      "category": "Windows system cleaner",
+      "focus": "Desktop",
+      "status": "Open source",
+      "note": "A local-first cleaner for the AI-agent era — explains every item, risk-codes it, and deletes only what you approve.",
+      "details": "Trashpanda targets what Windows Storage Sense ignores: AI-agent session databases, duplicate CLI installs, npm/Gradle/pip caches, bundled browsers, and stale build outputs. Scans are read-only by default. Deletions go to the Recycle Bin with a receipt you can undo.",
+      "role": "Author and developer — product design, Kotlin engine, Compose Desktop UI, and safety tests.",
+      "proof": [
+        "30 cleanup rules",
+        "Recycle Bin + undo receipt",
+        "CI-gated safety tests"
+      ],
+      "stack": "Kotlin · Compose Desktop · Windows",
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/Trashpanda",
+        "release": "https://github.com/Tauseef666-ctrl/Trashpanda/releases"
+      }
+    },
+    {
+      "id": "chrono-study",
+      "name": "Chrono Study",
+      "category": "Android study instrument",
+      "focus": "Android",
+      "status": "In development",
+      "note": "A focus timer, desk clock, planner, and analytics app that turns study sessions into a persistent record.",
+      "details": "Chrono Study turns an Android phone into a distraction-free study instrument: a landscape clock and screensaver on the desk, and a complete study system when picked up. Subjects, chapters, Pomodoro and custom timers, a daily planner, analytics, and exam prep run offline against a local Room database.",
+      "role": "Author and developer — concept, design, and native Android implementation.",
+      "proof": [
+        "Offline-first",
+        "Pomodoro + custom timers",
+        "Local analytics"
+      ],
+      "stack": "Kotlin · Jetpack Compose · Material 3 · Room",
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/Chrono-study",
+        "release": "https://github.com/Tauseef666-ctrl/Chrono-study/releases"
+      }
+    },
+    {
+      "id": "edupath-ai",
+      "name": "EduPath AI",
+      "category": "Adaptive learning agent",
+      "focus": "Web",
+      "status": "Live",
+      "note": "An explainable learning-path agent that evaluates evidence and replans the journey when a learner struggles.",
+      "details": "EduPath builds a learner profile, compares it with a target role, and computes prioritized skill gaps. A week-by-week roadmap is assessed through real checkpoints; when the evidence shows a weak concept, the system proposes a revised path and shows exactly why. The learner accepts or rejects every change.",
+      "role": "Author and developer — eight-agent pipeline, adaptive UX, and full-stack implementation. Built for the Agentic AI Hackathon 2026.",
+      "proof": [
+        "8-agent pipeline",
+        "Evidence-based replanning",
+        "Explainable answers"
+      ],
+      "stack": "Next.js 16 · React 19 · TypeScript · PHP sidecar",
+      "links": {
+        "live": "https://edupath-ai-alpha.vercel.app/",
+        "code": "https://github.com/Tauseef666-ctrl/edupath-ai"
+      }
+    },
+    {
+      "id": "cyber-journey",
+      "name": "Cyber Journey",
+      "category": "Learning · Cybersecurity",
+      "focus": "Learning",
+      "status": "Live",
+      "note": "A 90-day cybersecurity field manual with lessons, labs, cheatsheets, and a local progress tracker.",
+      "details": "A structured learning space for cybersecurity fundamentals. Ten modules cover networking, Security+, Linux, Python, traffic analysis, Git, ELK, cloud, and ethical hacking, with a MiniSOC capstone at the end.",
+      "role": "Author, curriculum designer, and developer.",
+      "proof": [
+        "10 modules",
+        "90 core days",
+        "MiniSOC capstone"
+      ],
+      "stack": "Python · Markdown · GitHub Pages",
+      "links": {
+        "live": "https://tauseef666-ctrl.github.io/cyber-journey/",
+        "code": "https://github.com/Tauseef666-ctrl/cyber-journey"
+      }
+    },
+    {
+      "id": "90-days-full-stack",
+      "name": "90 Days of Full-Stack",
+      "category": "Curriculum · Full-stack",
+      "focus": "Learning",
+      "status": "Live",
+      "note": "A 90-day full-stack curriculum from semantic HTML to a deployed, tested application.",
+      "details": "A complete, honest learning plan covering TypeScript, React 19, Next.js 16, Node, PostgreSQL, testing, security, Docker, and CI/CD — with daily lessons, project briefs, cheatsheets, and interview prep.",
+      "role": "Author, curriculum designer, and site builder.",
+      "proof": [
+        "13 weeks",
+        "3 portfolio projects",
+        "Interview prep"
+      ],
+      "stack": "Astro · TypeScript · Markdown",
+      "links": {
+        "live": "https://tauseef666-ctrl.github.io/90-days-of-full-stack-developer/",
+        "code": "https://github.com/Tauseef666-ctrl/90-days-of-full-stack-developer"
+      }
+    },
+    {
+      "id": "2nd-year-lateral",
+      "name": "2nd Year Lateral",
+      "category": "Study hub · BTEUP",
+      "focus": "Learning",
+      "status": "Live",
+      "note": "A BTEUP CSE study hub mapping the official syllabus to videos, notes, labs, and quizzes.",
+      "details": "A study hub for BTEUP lateral-entry CSE students. The official Foundation and Semester 3–6 syllabus is mapped to click-to-play videos, chapter notes with PDF export, labs, previous-year papers, and quizzes.",
+      "role": "Author and developer — information architecture, design, and implementation.",
+      "proof": [
+        "Semesters 3–6",
+        "PDF notes",
+        "Labs and quizzes"
+      ],
+      "stack": "React · TypeScript · Tailwind CSS",
+      "links": {
+        "live": "https://2nd-year-lateral.vercel.app/",
+        "code": "https://github.com/Tauseef666-ctrl/2nd-year-lateral"
+      }
+    },
+    {
+      "id": "evolve",
+      "name": "Evolve",
+      "category": "Android · Productivity",
+      "focus": "Android",
+      "status": "Open source",
+      "note": "A gamified todo app with goals, XP, and levels.",
+      "stack": "Kotlin · Android",
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/evolve"
+      }
+    },
+    {
+      "id": "ropetyper",
+      "name": "RopeTyper",
+      "category": "Android · Game",
+      "focus": "Android",
+      "status": "Open source",
+      "note": "A typing game for WPM and accuracy across difficulty levels.",
+      "stack": "Java · Android",
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/ropetyper"
+      }
+    },
+    {
+      "id": "luna-ai",
+      "name": "Luna AI",
+      "category": "Desktop · AI",
+      "focus": "Desktop",
+      "status": "Paused",
+      "note": "Paused at the local-model and hardware limit. Kept public as a learning case, not a finished product.",
+      "stack": "Electron · TypeScript · Ollama",
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/luna-ai"
+      }
+    },
+    {
+      "id": "cat-prep",
+      "name": "CAT PREP",
+      "category": "Web · Exam prep",
+      "focus": "Learning",
+      "status": "Repository only",
+      "note": "A CAT practice platform; the previous demo is currently offline.",
+      "stack": "TypeScript · React",
+      "links": {
+        "code": "https://github.com/Tauseef666-ctrl/CAT-PREP"
+      }
+    },
+    {
+      "id": "bsc-companion",
+      "name": "B.Sc Companion",
+      "category": "Web · Learning",
+      "focus": "Learning",
+      "status": "Live",
+      "note": "A mobile-first B.Sc study companion with notes and progress tracking.",
+      "stack": "Next.js · TypeScript",
+      "links": {
+        "live": "https://bsc-pi.vercel.app/",
+        "code": "https://github.com/Tauseef666-ctrl/bsc-companion"
+      }
+    },
+    {
+      "id": "btech-prep",
+      "name": "CSE Entrance Prep",
+      "category": "Web · Learning",
+      "focus": "Learning",
+      "status": "Live",
+      "note": "An offline-first study tracker for CSE entrance preparation.",
+      "stack": "JavaScript · HTML · CSS",
+      "links": {
+        "live": "https://btech-prep.netlify.app/",
+        "code": "https://github.com/Tauseef666-ctrl/btech-prep"
+      }
+    },
+    {
+      "id": "t2s",
+      "name": "T2S Study Together",
+      "category": "Mobile · Learning",
+      "focus": "Android",
+      "status": "In development",
+      "note": "A group study app with quizzes, shared notes, AI chat, and a focus timer.",
+      "stack": "React Native · Expo",
+      "links": {}
+    },
+    {
+      "id": "ecoscore",
+      "name": "EcoScore",
+      "category": "Web · Learning",
+      "focus": "Web",
+      "status": "Live",
+      "note": "A CBSE Class 12 Economics learning platform for concepts and revision.",
+      "stack": "React · Next.js",
+      "links": {
+        "live": "https://economics-beta.vercel.app/"
+      }
+    },
+    {
+      "id": "ninja-slice",
+      "name": "Ninja Slice",
+      "category": "Web · Experiment",
+      "focus": "Web",
+      "status": "Live",
+      "note": "A browser fruit game controlled by webcam hand tracking.",
+      "stack": "JavaScript · MediaPipe",
+      "links": {
+        "live": "https://fruitninja-by.netlify.app/"
+      }
+    },
+    {
+      "id": "portfolio",
+      "name": "This Portfolio",
+      "category": "Web · Portfolio",
+      "focus": "Web",
+      "status": "Live",
+      "note": "The editorial portfolio you're reading — React, TypeScript, and hand-written CSS.",
+      "stack": "React · TypeScript · Vite",
+      "links": {
+        "live": "https://tauseef-khan.is-a.dev/",
+        "code": "https://github.com/Tauseef666-ctrl/portfolio"
+      }
+    }
+  ]
+}

@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "data:refresh": "node scripts/refresh-github.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

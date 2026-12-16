@@ -3,24 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored === "dark" || stored === "light"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Tauseef Khan — Full-stack developer & designer</title>
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Tauseef Khan — web, Android & desktop developer</title>
     <meta
       name="description"
-      content="Portfolio of Tauseef Khan, a full-stack developer and designer building web, Android, and desktop products — with shipped work, curriculum, and credentials."
+      content="Portfolio of Tauseef Khan, a developer and designer in Bahraich, India. Web, Android, and desktop projects with live links, source, release notes, and a public build log."
     />
     <meta name="author" content="Tauseef Khan" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#f4f0e8" />
     <link rel="canonical" href="https://tauseef-khan.is-a.dev/" />
+    <link
+      rel="alternate"
+      type="application/json"
+      href="/data/projects.json"
+      title="Project data"
+    />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Tauseef Khan" />
-    <meta property="og:title" content="Tauseef Khan — Full-stack developer & designer" />
+    <meta property="og:title" content="Tauseef Khan — web, Android & desktop developer" />
     <meta
       property="og:description"
-      content="I build web, Android, and desktop products, then test them until they hold up. Selected work, tools, build log, and credentials."
+      content="Four projects in depth, an archive of the rest, a live build log, and credentials. Built by hand in Bahraich, India."
     />
     <meta property="og:url" content="https://tauseef-khan.is-a.dev/" />
     <meta property="og:image" content="https://tauseef-khan.is-a.dev/og.png" />
@@ -28,20 +53,27 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Tauseef Khan — full-stack developer and designer. I build web, Android, and desktop products."
+      content="Tauseef Khan — web, Android and desktop developer. Portfolio, field notes 2026."
     />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Tauseef Khan — Full-stack developer & designer" />
+    <meta name="twitter:title" content="Tauseef Khan — web, Android & desktop developer" />
     <meta
       name="twitter:description"
-      content="I build web, Android, and desktop products, then test them until they hold up."
+      content="Four projects in depth, an archive of the rest, a live build log, and credentials."
     />
     <meta name="twitter:image" content="https://tauseef-khan.is-a.dev/og.png" />
 
     <link
       rel="preload"
       href="/fonts/newsreader-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/inter-latin.woff2"
       as="font"
       type="font/woff2"
       crossorigin
@@ -55,8 +87,29 @@
         "url": "https://tauseef-khan.is-a.dev/",
         "image": "https://tauseef-khan.is-a.dev/og.png",
         "email": "mailto:tauseefbrh11@gmail.com",
-        "jobTitle": "Full-stack developer and designer",
-        "sameAs": ["https://github.com/Tauseef666-ctrl"]
+        "jobTitle": "Web, Android and desktop developer",
+        "description": "Developer and designer in Bahraich, India. Builds web, Android, and desktop products and keeps the work public.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bahraich",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        },
+        "knowsAbout": [
+          "Web development",
+          "Android development",
+          "Desktop development",
+          "TypeScript",
+          "Kotlin",
+          "Java",
+          "Python",
+          "Interface design",
+          "Software testing"
+        ],
+        "sameAs": [
+          "https://github.com/Tauseef666-ctrl",
+          "https://www.linkedin.com/in/tauseef-khan-91a47142b"
+        ]
       }
     </script>
   </head>

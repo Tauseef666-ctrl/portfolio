@@ -1,4 +1,4 @@
-import { certificates, type Certificate } from "../data/profile";
+import { certificates, education, type Certificate } from "../data/profile";
 import { ArrowUpRight } from "./Icons";
 import { SectionHead } from "./SectionHead";
 
@@ -19,13 +19,23 @@ export function Credentials() {
           meta={`${certificates.length} documents`}
         />
 
+        <div className="credentials-edu" data-reveal>
+          <p className="mono">Education</p>
+          <div>
+            <h3>{education.credential}</h3>
+            <p>
+              {education.board} · {education.semester} · {education.entry}
+            </p>
+          </div>
+        </div>
+
         <div className="credentials-grid">
           {groups.map((group) => {
             const items = certificates.filter((item) => item.type === group.type);
             if (items.length === 0) return null;
 
             return (
-              <section className="credential-group" key={group.type}>
+              <section className="credential-group" key={group.type} data-reveal>
                 <h3>
                   {group.label} <span>{String(items.length).padStart(2, "0")}</span>
                 </h3>

@@ -1,29 +1,36 @@
+import { About } from "./components/About";
+import { ArchiveWork } from "./components/ArchiveWork";
 import { BuildLog } from "./components/BuildLog";
-import { Capabilities } from "./components/Capabilities";
 import { Contact } from "./components/Contact";
 import { Credentials } from "./components/Credentials";
+import { FeaturedWork } from "./components/FeaturedWork";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
-import { Languages } from "./components/Languages";
-import { MoreWork } from "./components/MoreWork";
-import { NewWork } from "./components/NewWork";
-import { SelectedWork } from "./components/SelectedWork";
+import { Intro } from "./components/Intro";
+import { ScrollProgress } from "./components/ScrollProgress";
+import { Services } from "./components/Services";
+import { Skills } from "./components/Skills";
+import { useReveal } from "./hooks/useReveal";
 
 export default function App() {
+  useReveal();
+
   return (
     <>
       <a className="skip-link" href="#main">
         Skip to content
       </a>
+      <Intro />
+      <ScrollProgress />
       <Header />
       <main id="main">
         <Hero />
-        <SelectedWork />
-        <NewWork />
-        <MoreWork />
-        <Capabilities />
-        <Languages />
+        <FeaturedWork />
+        <ArchiveWork />
+        <Services />
+        <Skills />
+        <About />
         <BuildLog />
         <Credentials />
         <Contact />
