@@ -9,12 +9,14 @@ const snapshot = new Intl.DateTimeFormat("en-GB", {
   day: "numeric",
   month: "short",
   year: "numeric",
+  timeZone: "UTC",
 }).format(new Date(github.generatedAt));
 
 function commitDate(value: string) {
   return new Intl.DateTimeFormat("en-GB", {
     day: "2-digit",
     month: "short",
+    timeZone: "UTC",
   }).format(new Date(value));
 }
 
@@ -37,9 +39,9 @@ export function BuildLog() {
           </div>
           <div>
             <dd>
-              <CountUp value={github.totals.originalRepos} />
+              <CountUp value={github.totals.projectRepos} />
             </dd>
-            <dt>original repositories</dt>
+            <dt>original project repositories</dt>
           </div>
           <div>
             <dd>

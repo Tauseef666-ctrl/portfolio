@@ -293,7 +293,7 @@
     },
     {
       "id": "2nd-year-lateral",
-      "name": "2nd Year Lateral",
+      "name": "BTEUP CSE Hub",
       "category": "Study hub · BTEUP",
       "focus": "Learning",
       "status": "Live",
@@ -349,12 +349,19 @@
     },
     {
       "id": "cat-prep",
-      "name": "CAT PREP",
+      "name": "CAT Command",
       "category": "Web · Exam prep",
       "focus": "Learning",
       "status": "Repository only",
-      "note": "A CAT practice platform; the previous demo is currently offline.",
-      "stack": "TypeScript · React",
+      "note": "A local-first CAT preparation system built around one question: what should you study next? The previous demo is offline.",
+      "details": "Onboarding turns your target, time, and subjects into a study plan. Practice runs, mock analysis, spaced revision, mistakes, and analytics feed a daily next-action engine. All progress stays in the browser — no accounts — and the repo publishes no fabricated PYQs.",
+      "role": "Designer and developer — planning engines, content structure, and the full interface.",
+      "proof": [
+        "Local-first PWA",
+        "Daily next-action engine",
+        "Practice and mock analysis"
+      ],
+      "stack": "Next.js · TypeScript · Tailwind CSS",
       "links": {
         "code": "https://github.com/Tauseef666-ctrl/CAT-PREP"
       }

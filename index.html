@@ -4,8 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f0e8" />
     <script>
       (function () {
+        document.documentElement.classList.add("js");
+        var meta = document.querySelector('meta[name="theme-color"]');
         try {
           var stored = localStorage.getItem("theme");
           var theme =
@@ -16,6 +19,7 @@
                 : "light";
           document.documentElement.dataset.theme = theme;
           document.documentElement.style.colorScheme = theme;
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#141210" : "#f4f0e8");
         } catch (error) {
           document.documentElement.dataset.theme = "light";
         }
@@ -31,7 +35,6 @@
     />
     <meta name="author" content="Tauseef Khan" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#f4f0e8" />
     <link rel="canonical" href="https://tauseef-khan.is-a.dev/" />
     <link
       rel="alternate"
@@ -114,7 +117,7 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

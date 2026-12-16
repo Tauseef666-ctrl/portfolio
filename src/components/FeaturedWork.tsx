@@ -14,6 +14,8 @@ function BrowserFrame({
 }) {
   if (!project.screenshot) return null;
   const host = project.links.live ? new URL(project.links.live).host : "android build";
+  const base = project.screenshot.replace(/\.webp$/, "");
+  const hasVariants = base !== project.screenshot;
 
   return (
     <figure className="browser">
@@ -28,6 +30,12 @@ function BrowserFrame({
       </div>
       <img
         src={project.screenshot}
+        srcSet={
+          hasVariants
+            ? `${base}-720.webp 720w, ${base}-1080.webp 1080w, ${project.screenshot} 1440w`
+            : undefined
+        }
+        sizes={hasVariants ? "(min-width: 760px) 540px, 88vw" : undefined}
         alt={project.screenshotAlt ?? `${project.name} screenshot`}
         width={1440}
         height={900}
@@ -131,7 +139,9 @@ export function FeaturedWork() {
         node.scrollLeft +
         target.getBoundingClientRect().left -
         node.getBoundingClientRect().left,
-      behavior: "smooth",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
     });
   };
 
@@ -186,7 +196,7 @@ export function FeaturedWork() {
                     className="case-card__shot-link"
                     href={primary}
                     {...externalLinkProps(primary ?? "")}
-                    aria-label={`${project.name} — open project`}
+                    aria-label={`${project.name} — open ${new URL(primary ?? "").host}`}
                   >
                     <BrowserFrame project={project} priority={index === 0} />
                     <PhoneFrame project={project} />

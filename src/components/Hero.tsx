@@ -1,4 +1,4 @@
-import { certificates, site } from "../data/profile";
+import { certificates, languages, site } from "../data/profile";
 import { github } from "../lib/github";
 import { externalLinkProps } from "../lib/links";
 import { CountUp } from "./CountUp";
@@ -9,6 +9,7 @@ const snapshot = new Intl.DateTimeFormat("en-GB", {
   day: "numeric",
   month: "short",
   year: "numeric",
+  timeZone: "UTC",
 }).format(new Date(github.generatedAt));
 
 export function Hero() {
@@ -84,13 +85,13 @@ export function Hero() {
           </div>
           <div>
             <dd>
-              <CountUp value={github.totals.originalRepos} />
+              <CountUp value={github.totals.projectRepos} />
             </dd>
-            <dt>original repositories</dt>
+            <dt>original project repositories</dt>
           </div>
           <div>
             <dd>
-              <CountUp value={6} />
+              <CountUp value={languages.length} />
             </dd>
             <dt>primary languages</dt>
           </div>

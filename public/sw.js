@@ -2,7 +2,7 @@
    Network-first for pages, stale-while-revalidate for same-origin assets.
    Certificate PDFs stay network-only so large files never fill the cache. */
 
-const CACHE = "tk-field-notes-v1";
+const CACHE = "tk-field-notes-v2";
 const SHELL = ["./", "./offline.html", "./favicon.svg", "./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
@@ -37,17 +37,24 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin || isCertificate(url)) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(
-      fetch(request)
+    // Cache pages without the fragment so later visits to the same path or a
+    // different #section still find the cached document offline.
+    const cacheKey = `${url.origin}${url.pathname}${url.search}`;
+    const network = fetch(request);
+    event.waitUntil(
+      network
         .then((response) => {
+          if (!response.ok) return undefined;
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
-          return response;
+          return caches.open(CACHE).then((cache) => cache.put(cacheKey, copy));
         })
-        .catch(async () => {
-          const cached = await caches.match(request);
-          return cached || caches.match("./offline.html");
-        }),
+        .catch(() => undefined),
+    );
+    event.respondWith(
+      network.catch(async () => {
+        const cached = await caches.match(cacheKey);
+        return cached || caches.match("./offline.html");
+      }),
     );
     return;
   }

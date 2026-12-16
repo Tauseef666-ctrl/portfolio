@@ -93,7 +93,6 @@ html[data-theme="dark"] ::selection {
 }
 
 html {
-  scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-height) + 1.5rem);
   -webkit-text-size-adjust: 100%;
 }
@@ -701,7 +700,7 @@ main {
   counter-reset: section;
 }
 
-[data-reveal] {
+html.js [data-reveal] {
   opacity: 0;
   transform: translateY(22px);
   transition:
@@ -710,7 +709,7 @@ main {
   transition-delay: var(--reveal-delay, 0ms);
 }
 
-[data-reveal].is-revealed {
+html.js [data-reveal].is-revealed {
   opacity: 1;
   transform: none;
 }
@@ -2303,6 +2302,19 @@ body {
 
 .site-header {
   animation: none;
+}
+
+/* Skip layout and paint for robust, text-heavy below-fold sections until
+   they approach the viewport. Build log and contact stay fully rendered so
+   assistive-tech and audit background/target calculations stay accurate. */
+main > #work,
+main > #archive,
+main > #services,
+main > #skills,
+main > #about,
+main > #credentials {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }
 
 .header__inner {
@@ -4153,7 +4165,7 @@ html[data-theme="dark"] .phone {
 .contact-v2__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.4rem;
+  gap: 0.5rem 1.5rem;
   margin-top: 1.8rem;
 }
 

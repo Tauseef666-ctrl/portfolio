@@ -44,9 +44,10 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="container header__inner">
-        <a className="brand" href="#top" aria-label={`${site.name} — back to top`}>
+        <a className="brand" href="#top">
           <span className="brand__name">{site.name}</span>
           <span className="brand__sub">Field notes · 2026</span>
+          <span className="sr-only"> — back to top</span>
         </a>
 
         <nav className="header__nav" aria-label="Primary">

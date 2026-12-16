@@ -5,16 +5,17 @@ const KEY = "tk-intro-seen";
 type Phase = "hidden" | "shown" | "leaving";
 
 export function Intro() {
-  const [phase, setPhase] = useState<Phase>(() => {
-    if (typeof window === "undefined") return "hidden";
+  const [phase, setPhase] = useState<Phase>("hidden");
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     try {
-      if (sessionStorage.getItem(KEY)) return "hidden";
+      if (sessionStorage.getItem(KEY)) return;
     } catch {
-      return "hidden";
+      // Storage blocked: still show the one-time intro after hydration.
     }
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return "hidden";
-    return "shown";
-  });
+    setPhase("shown");
+  }, []);
 
   const finish = useCallback(() => {
     setPhase((current) => (current === "shown" ? "leaving" : current));
@@ -52,7 +53,6 @@ export function Intro() {
   return (
     <div
       className={`intro${phase === "leaving" ? " intro--leaving" : ""}`}
-      role="presentation"
       onClick={finish}
     >
       <button className="intro__skip" type="button" onClick={finish}>

@@ -10,6 +10,7 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.ssr
 *.local
 _temp_raw_frames
 frames_24fps_1280x720 for animation website.zip

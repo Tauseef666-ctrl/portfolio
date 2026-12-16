@@ -97,7 +97,7 @@ export const capabilities = [
     proof: [
       { label: "EduPath AI", href: "#archive-edupath-ai" },
       { label: "Noorul Quran", href: "#featured-noorul-quran" },
-      { label: "2nd Year Lateral", href: "#archive-2nd-year-lateral" },
+      { label: "BTEUP CSE Hub", href: "#archive-2nd-year-lateral" },
     ],
   },
   {
@@ -153,7 +153,7 @@ export const languages = [
     links: [
       { label: "EduPath AI", href: "#archive-edupath-ai" },
       { label: "Noorul Quran", href: "#featured-noorul-quran" },
-      { label: "2nd Year Lateral", href: "#archive-2nd-year-lateral" },
+      { label: "BTEUP CSE Hub", href: "#archive-2nd-year-lateral" },
       { label: "Space Research", href: "#featured-space-research" },
     ],
   },
@@ -261,10 +261,10 @@ export const buildLog = [
     period: "Sep 2026",
     title: "Education platforms and agentic AI",
     body:
-      "Built B.Sc Companion, CAT PREP, and 2nd Year Lateral, plus two hackathon builds: EduPath AI for the Agentic AI Hackathon 2026 and DevFlow AI for the IBM Bob 2.0 Hackathon.",
+      "Built B.Sc Companion, CAT Command, and BTEUP CSE Hub, plus two hackathon builds: EduPath AI for the Agentic AI Hackathon 2026 and DevFlow AI for the IBM Bob 2.0 Hackathon.",
     links: [
       { label: "B.Sc Companion", href: "https://bsc-pi.vercel.app/" },
-      { label: "2nd Year Lateral", href: "#archive-2nd-year-lateral" },
+      { label: "BTEUP CSE Hub", href: "#archive-2nd-year-lateral" },
       { label: "EduPath AI", href: "#archive-edupath-ai" },
       { label: "DevFlow AI", href: "#archive-devflow-ai" },
     ],
@@ -301,15 +301,6 @@ export const buildLog = [
       { label: "Space Research", href: "#featured-space-research" },
     ],
   },
-];
-
-export const buildStats = [
-  { value: "25", label: "public repositories" },
-  { value: "20+", label: "projects built" },
-  { value: "6", label: "primary languages" },
-  { value: "12", label: "certificates" },
-  { value: "2", label: "hackathons" },
-  { value: "3", label: "Deloitte simulations" },
 ];
 
 export const certificates: Certificate[] = [

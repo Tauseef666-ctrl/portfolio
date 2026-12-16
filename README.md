@@ -9,7 +9,7 @@ Live: **https://tauseef-khan.is-a.dev/**
 - React 19 + TypeScript
 - Vite 8
 - Hand-written CSS, native `<details>` interactions, no animation libraries
-- Self-hosted Newsreader, Inter, and IBM Plex Mono
+- Self-hosted Newsreader, Inter, and IBM Plex Mono (WOFF2, Latin + punctuation + arrow subsets; Newsreader pinned to a display optical size and kept variable in weight to cut page weight by about half)
 - PWA: manifest, service worker, offline page, PNG icons
 
 ## Run it
@@ -114,6 +114,8 @@ workflow uses the default `GITHUB_TOKEN` with `contents: write` and commits
 - DevFlow AI was a two-person IBM Bob 2.0 Hackathon build; the site credits Hifza Irfan for frontend/UI.
 - CyberSec Hub figures use the verified repository and release data: 7 tracks, 39 lessons, 25 sections, 200 quiz questions, 430 KB APK.
 - Python Learn App has no public web deployment; the install path is the 5.5 MB Android APK.
+- Project display names follow the live app or repo README where they differ from the repo slug: BTEUP CSE Hub (`2nd-year-lateral`) and CAT Command (`CAT-PREP`). CAT Command's old Vercel demo returns 404, so it is marked repository-only.
+- Original project repository counts exclude forks, the profile repo, `ig-media`, and `register`.
 - Education is shown as BTEUP Diploma in Computer Science & Engineering, 3rd semester, lateral entry. The institution name, start year, and expected completion have not been supplied.
 - LinkedIn and email are current. The résumé is not published until a PDF is supplied.
 - All 12 original certificate files are preserved at their existing paths.

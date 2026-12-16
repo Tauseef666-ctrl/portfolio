@@ -69,9 +69,11 @@ export function About() {
               <div>
                 <dt>Publishing since</dt>
                 <dd>
-                  {new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric" }).format(
-                    new Date(github.user.createdAt),
-                  )}
+                  {new Intl.DateTimeFormat("en-GB", {
+                    month: "long",
+                    year: "numeric",
+                    timeZone: "UTC",
+                  }).format(new Date(github.user.createdAt))}
                 </dd>
               </div>
               <div>

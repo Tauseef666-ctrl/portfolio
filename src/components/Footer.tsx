@@ -16,6 +16,7 @@ export function Footer() {
   const updated = new Intl.DateTimeFormat("en-GB", {
     month: "long",
     year: "numeric",
+    timeZone: "UTC",
   }).format(new Date(github.generatedAt));
 
   return (
