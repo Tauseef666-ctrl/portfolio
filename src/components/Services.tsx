@@ -1,10 +1,11 @@
+import type { CSSProperties } from "react";
 import { contact, services, site } from "../data/profile";
 import { ArrowUpRight, Mail } from "./Icons";
 import { SectionHead } from "./SectionHead";
 
 export function Services() {
   return (
-    <section id="services" className="section services-v2">
+    <section id="services" className="section services panel--coral">
       <div className="container">
         <SectionHead
           title="Small builds, properly finished."
@@ -12,25 +13,25 @@ export function Services() {
           meta="Services · how it works"
         />
 
-        <div className="services-v2__grid">
-          <div className="services-v2__intro">
-            <p className="services-v2__lede">
+        <div className="services__grid">
+          <div className="services__intro" data-reveal>
+            <p className="services__lede">
               I take on a small number of projects at a time. Most are business sites,
               portfolios, educational tools, and focused web apps. If your project needs
               a team of ten, I will say so.
             </p>
 
-            <ul className="services-v2__list">
+            <ul className="services__list">
               {contact.focus.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
 
-            <a className="button button--lg" href={`mailto:${site.email}`}>
+            <a className="btn btn--ink btn--lg" href={`mailto:${site.email}`}>
               Start with an email
               <Mail />
             </a>
-            <p className="services-v2__fine">
+            <p className="services__fine">
               No price list on this page. Scope changes the number, so the quote comes after
               the brief — not before it.{" "}
               <a href="#contact">
@@ -40,8 +41,13 @@ export function Services() {
           </div>
 
           <ol className="process">
-            {services.map((service) => (
-              <li className="process__step" key={service.step}>
+            {services.map((service, index) => (
+              <li
+                className="process__step"
+                key={service.step}
+                data-reveal
+                style={{ "--reveal-delay": `${index * 70}ms` } as CSSProperties}
+              >
                 <span className="process__number" aria-hidden="true">
                   {service.step}
                 </span>

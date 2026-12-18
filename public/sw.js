@@ -1,16 +1,39 @@
-/* Field Notes service worker.
+/* Tauseef Khan portfolio service worker — chromatic press edition.
    Network-first for pages, stale-while-revalidate for same-origin assets.
    Certificate PDFs stay network-only so large files never fill the cache. */
 
-const CACHE = "tk-field-notes-v2";
-const SHELL = ["./", "./offline.html", "./favicon.svg", "./manifest.webmanifest"];
+const CACHE = "tk-press-v4";
+const SHELL = [
+  "./",
+  "./offline.html",
+  "./favicon.svg",
+  "./manifest.webmanifest",
+  "./fonts/bricolage.woff2",
+  "./fonts/archivo.woff2",
+  "./fonts/jetbrains-mono.woff2",
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) => cache.addAll(SHELL))
-      .then(() => self.skipWaiting()),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      await cache.addAll(SHELL);
+      // Hashed Vite bundles are discovered from the prerendered page so a
+      // single visit is enough for the shell to work offline.
+      try {
+        const page = await cache.match("./");
+        const html = page ? await page.text() : "";
+        const assets = [...html.matchAll(/(?:src|href)="(\.?\/[^"]+\.(?:js|css))"/g)].map(
+          (match) => new URL(match[1], self.location.href).href,
+        );
+        await Promise.all(
+          [...new Set(assets)].map((asset) => cache.add(asset).catch(() => undefined)),
+        );
+      } catch {
+        // The runtime cache below still fills in missing assets after the shell.
+      }
+      await self.skipWaiting();
+    })(),
   );
 });
 

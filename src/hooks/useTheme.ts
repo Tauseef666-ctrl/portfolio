@@ -29,7 +29,7 @@ function applyTheme(theme: Theme) {
   }
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", theme === "dark" ? "#141210" : "#f4f0e8");
+    ?.setAttribute("content", theme === "dark" ? "#0d0f15" : "#f2eadb");
   listeners.forEach((listener) => listener());
 }
 

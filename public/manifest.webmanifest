@@ -1,16 +1,20 @@
 {
-  "name": "Tauseef Khan — Field Notes",
+  "name": "Tauseef Khan \u2014 Portfolio",
   "short_name": "Tauseef Khan",
-  "description": "Portfolio of Tauseef Khan, a web, Android, and desktop developer in Bahraich, India.",
+  "description": "Proof of work by Tauseef Khan, a web, Android, and desktop developer in Bahraich, India.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#f4f0e8",
-  "theme_color": "#f4f0e8",
+  "background_color": "#f2eadb",
+  "theme_color": "#f2eadb",
   "lang": "en",
-  "categories": ["portfolio", "productivity", "education"],
+  "categories": [
+    "portfolio",
+    "productivity",
+    "education"
+  ],
   "icons": [
     {
       "src": "/icons/icon-192.png",

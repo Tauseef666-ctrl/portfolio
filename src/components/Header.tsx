@@ -45,8 +45,13 @@ export function Header() {
     <header className="site-header">
       <div className="container header__inner">
         <a className="brand" href="#top">
-          <span className="brand__name">{site.name}</span>
-          <span className="brand__sub">Field notes · 2026</span>
+          <span className="brand__mark" aria-hidden="true">
+            TK
+          </span>
+          <span className="brand__text">
+            <span className="brand__name">{site.name}</span>
+            <span className="brand__sub">Web · Android · Desktop</span>
+          </span>
           <span className="sr-only"> — back to top</span>
         </a>
 
@@ -67,7 +72,13 @@ export function Header() {
         </div>
 
         <details className="mobile-menu" ref={menu}>
-          <summary>Menu</summary>
+          <summary>
+            Menu
+            <span className="mobile-menu__bars" aria-hidden="true">
+              <i />
+              <i />
+            </span>
+          </summary>
           <nav
             aria-label="Mobile"
             onClick={(event) => {
@@ -79,7 +90,9 @@ export function Header() {
                 {item.label}
               </a>
             ))}
-            <a href={`mailto:${site.email}`}>Hire me — {site.email}</a>
+            <a className="mobile-menu__cta" href={`mailto:${site.email}`}>
+              Hire me — {site.email}
+            </a>
           </nav>
         </details>
       </div>

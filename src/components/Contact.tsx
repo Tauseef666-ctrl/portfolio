@@ -1,26 +1,26 @@
 import { contact, site } from "../data/profile";
 import { externalLinkProps } from "../lib/links";
-import { ArrowUpRight, Github, Linkedin, Mail, MapPin } from "./Icons";
+import { ArrowUpRight, Asterisk, Github, Linkedin, Mail, MapPin } from "./Icons";
 
 export function Contact() {
   return (
-    <section id="contact" className="section contact-v2">
+    <section id="contact" className="section contact panel--ink">
+      <Asterisk className="contact__star" aria-hidden="true" />
       <div className="container">
-        <div className="contact-v2__head">
-          <p className="eyebrow">Contact · open for freelance</p>
-          <h2>{contact.heading}</h2>
+        <div className="contact__top">
+          <h2 className="contact__title">{contact.heading}</h2>
+          <a className="contact__email" href={`mailto:${site.email}`}>
+            {site.email}
+            <ArrowUpRight />
+          </a>
         </div>
 
-        <div className="contact-v2__grid">
-          <div className="contact-v2__main">
-            <p className="contact-v2__note">{contact.note}</p>
-            <a className="contact-v2__email" href={`mailto:${site.email}`}>
-              {site.email}
-              <ArrowUpRight />
-            </a>
-            <p className="contact-v2__reply">{contact.replyNote}</p>
+        <div className="contact__grid">
+          <div className="contact__main">
+            <p className="contact__note">{contact.note}</p>
+            <p className="contact__reply">{contact.replyNote}</p>
 
-            <div className="contact-v2__links">
+            <div className="contact__links">
               <a href={site.github} {...externalLinkProps(site.github)}>
                 <Github /> GitHub
               </a>
@@ -33,15 +33,15 @@ export function Contact() {
             </div>
           </div>
 
-          <aside className="contact-v2__aside">
-            <p className="eyebrow">What I can help with</p>
+          <aside className="contact__aside">
+            <h3>What I can help with</h3>
             <ul>
               {contact.focus.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
 
-            <div className="contact-v2__where">
+            <div className="contact__where">
               <p>
                 <MapPin /> {site.location}
               </p>

@@ -4,24 +4,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#f4f0e8" />
+    <meta name="theme-color" content="#f2eadb" />
     <title>Offline — Tauseef Khan</title>
     <style>
       :root {
         color-scheme: light dark;
-        --paper: #f4f0e8;
-        --ink: #171512;
-        --soft: #514b43;
-        --accent: #a8492a;
-        --rule: #d8d0c2;
+        --bg: #f2eadb;
+        --ink: #121318;
+        --surface: #fbf5e9;
+        --soft: #4d4a43;
+        --blue: #1f37e0;
+        --coral: #ff5b3a;
+        --line: #c9bda8;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --paper: #141210;
-          --ink: #f1ebe0;
-          --soft: #c6bbab;
-          --accent: #d97757;
-          --rule: #2f2a24;
+          --bg: #0d0f15;
+          --ink: #f3eddf;
+          --surface: #141924;
+          --soft: #c3beb2;
+          --blue: #8b9cff;
+          --coral: #ff6e4e;
+          --line: #2b3140;
         }
       }
       * { box-sizing: border-box; }
@@ -31,48 +35,64 @@
         display: grid;
         place-items: center;
         padding: 1.5rem;
-        background: var(--paper);
+        background: var(--bg);
         color: var(--ink);
-        font-family: Georgia, "Times New Roman", serif;
+        font-family: Archivo, system-ui, -apple-system, "Segoe UI", sans-serif;
       }
-      main { width: min(34rem, 100%); border-top: 1px solid var(--ink); padding-top: 1rem; }
-      p { margin: 0; }
-      .eyebrow {
-        font-family: ui-monospace, "IBM Plex Mono", monospace;
-        font-size: 0.65rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: var(--soft);
-      }
-      h1 { margin: 0.8rem 0 0; font-size: clamp(2.4rem, 9vw, 4rem); line-height: 0.95; font-weight: 400; letter-spacing: -0.04em; }
-      h1 em { color: var(--accent); }
-      .note { margin-top: 1.2rem; color: var(--soft); line-height: 1.7; font-family: system-ui, sans-serif; }
-      a {
+      main { width: min(36rem, 100%); }
+      .tag {
         display: inline-flex;
         align-items: center;
-        min-height: 44px;
-        margin-top: 1.5rem;
-        padding: 0.65rem 0.9rem;
-        border: 1px solid var(--ink);
-        color: var(--ink);
-        text-decoration: none;
-        font-family: ui-monospace, "IBM Plex Mono", monospace;
-        font-size: 0.7rem;
-        letter-spacing: 0.06em;
+        gap: 0.5rem;
+        margin: 0;
+        padding: 0.4rem 0.65rem;
+        background: var(--coral);
+        color: #121318;
+        font-family: ui-monospace, "JetBrains Mono", monospace;
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 0.07em;
         text-transform: uppercase;
       }
-      a:hover, a:focus-visible { background: var(--ink); color: var(--paper); outline: none; }
+      h1 {
+        margin: 1.2rem 0 0;
+        font-size: clamp(3rem, 11vw, 5.6rem);
+        line-height: 0.92;
+        font-weight: 800;
+        letter-spacing: -0.035em;
+      }
+      h1 em { font-style: normal; color: var(--blue); }
+      .note {
+        margin-top: 1.4rem;
+        max-width: 44ch;
+        color: var(--soft);
+        line-height: 1.65;
+      }
+      a.retry {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        margin-top: 1.7rem;
+        padding: 0.7rem 1.2rem;
+        border: 2px solid var(--blue);
+        background: var(--blue);
+        color: #fbf5e9;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a.retry:hover, a.retry:focus-visible { background: var(--surface); color: var(--blue); }
     </style>
   </head>
   <body>
     <main>
-      <p class="eyebrow">No connection · cached page unavailable</p>
+      <p class="tag">No connection · press is quiet</p>
       <h1>You're offline.<br /><em>The work is still here.</em></h1>
       <p class="note">
         This page has not been cached yet. Reconnect and reload to see the portfolio,
         project screenshots, and the live build log.
       </p>
-      <a href="/">Try again</a>
+      <a class="retry" href="/">Try again</a>
     </main>
   </body>
 </html>

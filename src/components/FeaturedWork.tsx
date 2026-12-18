@@ -35,7 +35,7 @@ function BrowserFrame({
             ? `${base}-720.webp 720w, ${base}-1080.webp 1080w, ${project.screenshot} 1440w`
             : undefined
         }
-        sizes={hasVariants ? "(min-width: 760px) 540px, 88vw" : undefined}
+        sizes={hasVariants ? "(min-width: 1100px) 600px, (min-width: 760px) 52vw, 88vw" : undefined}
         alt={project.screenshotAlt ?? `${project.name} screenshot`}
         width={1440}
         height={900}
@@ -146,7 +146,7 @@ export function FeaturedWork() {
   };
 
   return (
-    <section id="work" className="section featured-v2">
+    <section id="work" className="section featured panel--blue">
       <div className="container">
         <SectionHead
           title="Four projects, in depth."
@@ -155,7 +155,7 @@ export function FeaturedWork() {
         />
 
         <div className="rail-head">
-          <p>
+          <p className="rail-head__hint">
             <span className="mono">Case files</span> — drag, swipe, or use the arrows.
           </p>
           <div className="rail-controls">
@@ -188,7 +188,10 @@ export function FeaturedWork() {
           const primary = project.links.live ?? project.links.code;
           return (
             <article className="case-card" id={`featured-${project.id}`} key={project.id}>
-              <div className="case-card__visual">
+              <div
+                className="case-card__visual"
+                data-index={String(index + 1).padStart(2, "0")}
+              >
                 {project.theme === "python" ? (
                   <PythonCover />
                 ) : (
@@ -271,7 +274,7 @@ export function FeaturedWork() {
                 </div>
 
                 <details className="case-card__details">
-                  <summary>Role & notes</summary>
+                  <summary>Role &amp; notes</summary>
                   <p>{project.role}</p>
                   {project.disclosure ? <p>{project.disclosure}</p> : null}
                 </details>
@@ -279,6 +282,16 @@ export function FeaturedWork() {
             </article>
           );
         })}
+      </div>
+
+      <div className="container">
+        <div className="rail-bar" aria-hidden="true">
+          <span
+            style={{
+              transform: `scaleX(${(active + 1) / featured.length})`,
+            }}
+          />
+        </div>
       </div>
     </section>
   );

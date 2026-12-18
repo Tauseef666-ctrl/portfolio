@@ -22,7 +22,7 @@ function commitDate(value: string) {
 
 export function BuildLog() {
   return (
-    <section id="build-log" className="section build-v2">
+    <section id="build-log" className="section build">
       <div className="container">
         <SectionHead
           title="The work behind the work."
@@ -30,37 +30,37 @@ export function BuildLog() {
           meta="Build log · live"
         />
 
-        <dl className="build-v2__stats">
+        <dl className="build__stats" data-reveal>
           <div>
+            <dt>public repositories</dt>
             <dd>
               <CountUp value={github.totals.publicRepos} />
             </dd>
-            <dt>public repositories</dt>
           </div>
           <div>
+            <dt>original project repositories</dt>
             <dd>
               <CountUp value={github.totals.projectRepos} />
             </dd>
-            <dt>original project repositories</dt>
           </div>
           <div>
+            <dt>certificates</dt>
             <dd>
               <CountUp value={certificates.length} />
             </dd>
-            <dt>certificates</dt>
           </div>
           <div>
+            <dt>hackathon builds</dt>
             <dd>
               <CountUp value={2} />
             </dd>
-            <dt>hackathon builds</dt>
           </div>
         </dl>
 
-        <div className="build-v2__grid">
-          <div className="timeline timeline--v2">
+        <div className="build__grid">
+          <div className="timeline">
             {buildLog.map((entry, index) => (
-              <article className="timeline-item" key={entry.period}>
+              <article className="timeline-item" key={entry.period} data-reveal>
                 <p className="timeline-item__period">{entry.period}</p>
                 <div className="timeline-item__body">
                   <span className="timeline-item__index" aria-hidden="true">
@@ -80,9 +80,9 @@ export function BuildLog() {
             ))}
           </div>
 
-          <aside className="live-feed" aria-labelledby="live-feed-title">
+          <aside className="live-feed" aria-labelledby="live-feed-title" data-reveal>
             <div className="live-feed__head">
-              <p className="eyebrow">
+              <p className="live-feed__tag">
                 <span className="dot" aria-hidden="true" /> Latest from GitHub
               </p>
               <h3 id="live-feed-title">Recent commits</h3>

@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import type { CSSProperties } from "react";
 import type { ArchiveProject } from "../data/profile";
 import { autoProjects } from "../lib/github";
 import { externalLinkProps } from "../lib/links";
@@ -34,7 +35,7 @@ export function ArchiveWork() {
   }, []);
 
   return (
-    <section id="archive" className="section archive-v2">
+    <section id="archive" className="section archive">
       <div className="container">
         <SectionHead
           title="The rest of the shelf."
@@ -63,13 +64,18 @@ export function ArchiveWork() {
         </div>
 
         <div className="archive-list archive-list--enter" key={filter}>
-          {visible.map((project) => {
+          {visible.map((project, index) => {
             const primary = project.links.live ?? project.links.code;
             return (
-              <details className="archive-item" id={`archive-${project.id}`} key={project.id}>
+              <details
+                className="archive-item"
+                id={`archive-${project.id}`}
+                key={project.id}
+                style={{ "--i": index } as CSSProperties}
+              >
                 <summary>
                   <span className="archive-item__index" aria-hidden="true">
-                    §
+                    {String(index + 1).padStart(2, "0")}
                   </span>
                   <span className="archive-item__name">
                     {project.name}

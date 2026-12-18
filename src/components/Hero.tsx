@@ -1,8 +1,8 @@
-import { certificates, languages, site } from "../data/profile";
+import { certificates, education, languages, site } from "../data/profile";
 import { github } from "../lib/github";
 import { externalLinkProps } from "../lib/links";
 import { CountUp } from "./CountUp";
-import { ArrowDown, Github, Linkedin, Mail, MapPin } from "./Icons";
+import { ArrowDown, Asterisk, Github, Linkedin, Mail, MapPin } from "./Icons";
 import { MagneticLink } from "./MagneticLink";
 
 const snapshot = new Intl.DateTimeFormat("en-GB", {
@@ -14,44 +14,64 @@ const snapshot = new Intl.DateTimeFormat("en-GB", {
 
 export function Hero() {
   return (
-    <section id="top" className="hero-v2" aria-labelledby="hero-title">
-      <div className="container">
-        <div className="hero-v2__masthead">
-          <p className="hero-v2__kicker">Tauseef Khan — developer & designer</p>
-          <p className="hero-v2__place">
-            <MapPin /> Bahraich, Uttar Pradesh
-          </p>
-          <p className="hero-v2__edition">Field notes / 2026</p>
+    <section id="top" className="hero" aria-labelledby="hero-title">
+      <div className="hero__dots" aria-hidden="true" />
+      <div className="container hero__inner">
+        <div className="hero__stage">
+          <h1 id="hero-title" className="hero__title">
+            <span className="hero__line">
+              <span className="hero__word">Tauseef</span>
+            </span>
+            <span className="hero__line hero__line--indent">
+              <span className="hero__word hero__word--accent">
+                <span className="hero__ghost" aria-hidden="true">
+                  Khan
+                </span>
+                <span className="hero__solid">Khan</span>
+              </span>
+            </span>
+          </h1>
+
+          <div className="hero__badge" aria-hidden="true">
+            <svg className="hero__badge-ring" viewBox="0 0 220 220">
+              <defs>
+                <path
+                  id="hero-badge-path"
+                  d="M110,110 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#hero-badge-path" startOffset="0">
+                  OPEN TO FREELANCE WORK · BAHRAICH, INDIA · WEB · ANDROID · DESKTOP ·
+                </textPath>
+              </text>
+            </svg>
+            <span className="hero__badge-core">
+              <Asterisk />
+            </span>
+          </div>
         </div>
 
-        <div className="hero-v2__grid">
-          <div className="hero-v2__copy">
-            <p className="hero-v2__availability">
-              <span className="dot" aria-hidden="true" />
-              {site.availability}
+        <div className="hero__lower">
+          <div className="hero__copy">
+            <p className="hero__statement">
+              I build web, Android, and desktop products.{" "}
+              <em>Then I test them until they hold up.</em>
             </p>
+            <p className="hero__intro">{site.intro}</p>
 
-            <h1 id="hero-title" className="hero-v2__title">
-              <span>I build web, Android,</span>
-              <span>and desktop products.</span>
-              <span>Then I test them</span>
-              <span className="hero-v2__accent">until they hold up.</span>
-            </h1>
-
-            <p className="hero-v2__intro">{site.intro}</p>
-
-            <div className="hero-v2__actions">
-              <MagneticLink className="button button--lg" href="#work">
-                View work
+            <div className="hero__actions">
+              <MagneticLink className="btn btn--blue btn--lg" href="#work">
+                See the work
                 <ArrowDown />
               </MagneticLink>
-              <a className="button button--ghost" href={`mailto:${site.email}`}>
+              <a className="btn btn--ink btn--lg" href={`mailto:${site.email}`}>
                 Hire me
                 <Mail />
               </a>
             </div>
 
-            <div className="hero-v2__links">
+            <div className="hero__links">
               <a href={site.github} {...externalLinkProps(site.github)}>
                 <Github /> GitHub
               </a>
@@ -64,46 +84,68 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="hero-v2__ambient" aria-hidden="true">
-            <div className="orbit orbit--outer" />
-            <div className="orbit orbit--inner" />
-            <div className="orbit orbit--ticks" />
-            <span className="orbit__dot" />
-            <span className="orbit__label orbit__label--top">27.57° N / 81.59° E</span>
-            <span className="orbit__label orbit__label--mid">BAHRAICH</span>
-            <span className="orbit__label orbit__label--bottom">OPEN / FREELANCE</span>
-            <span className="orbit__center">TK</span>
-          </div>
+          <aside className="hero__slip" aria-label="Quick facts">
+            <div className="hero__slip-head">
+              <span>Specimen sheet</span>
+              <span>2026</span>
+            </div>
+            <dl className="hero__facts">
+              <div>
+                <dt>Based</dt>
+                <dd>
+                  <MapPin /> {site.location}
+                </dd>
+              </div>
+              <div>
+                <dt>Studying</dt>
+                <dd>
+                  {education.board} · {education.credential} · {education.semester}
+                </dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>
+                  <span className="dot" aria-hidden="true" />
+                  {site.availability}
+                </dd>
+              </div>
+            </dl>
+            <div className="hero__slip-foot" aria-hidden="true">
+              <span>27.57° N</span>
+              <span>81.59° E</span>
+              <span>Press run 01</span>
+            </div>
+          </aside>
         </div>
 
-        <dl className="hero-v2__stats">
+        <dl className="hero__stats">
           <div>
+            <dt>public repositories</dt>
             <dd>
               <CountUp value={github.totals.publicRepos} />
             </dd>
-            <dt>public repositories</dt>
           </div>
           <div>
+            <dt>original project repositories</dt>
             <dd>
               <CountUp value={github.totals.projectRepos} />
             </dd>
-            <dt>original project repositories</dt>
           </div>
           <div>
+            <dt>primary languages</dt>
             <dd>
               <CountUp value={languages.length} />
             </dd>
-            <dt>primary languages</dt>
           </div>
           <div>
+            <dt>certificates on file</dt>
             <dd>
               <CountUp value={certificates.length} />
             </dd>
-            <dt>certificates on file</dt>
           </div>
         </dl>
 
-        <p className="hero-v2__source">
+        <p className="hero__source">
           Repository counts read live from GitHub · snapshot {snapshot} ·{" "}
           <a href={site.github} {...externalLinkProps(site.github)}>
             verify on GitHub

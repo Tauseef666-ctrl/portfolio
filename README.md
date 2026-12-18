@@ -1,6 +1,6 @@
-# Tauseef Khan — Field Notes
+# Tauseef Khan — Chromatic Press
 
-A hand-built editorial portfolio for Tauseef Khan, a web, Android, and desktop developer in Bahraich, India. It leads with four projects in depth, keeps the rest in a filterable archive, publishes a dated build log with recent commits from GitHub, and stays readable in light and dark mode.
+A hand-built print-sheet portfolio for Tauseef Khan, a web, Android, and desktop developer in Bahraich, India. Cobalt, coral, and black ink on warm newsprint, oversized grotesque type, halftone dots, and offset plates. It leads with four projects in depth, keeps the rest in a filterable archive, publishes a dated build log with recent commits from GitHub, and stays readable in light and dark mode.
 
 Live: **https://tauseef-khan.is-a.dev/**
 
@@ -9,7 +9,7 @@ Live: **https://tauseef-khan.is-a.dev/**
 - React 19 + TypeScript
 - Vite 8
 - Hand-written CSS, native `<details>` interactions, no animation libraries
-- Self-hosted Newsreader, Inter, and IBM Plex Mono (WOFF2, Latin + punctuation + arrow subsets; Newsreader pinned to a display optical size and kept variable in weight to cut page weight by about half)
+- Self-hosted Bricolage Grotesque (display), Archivo (body), and JetBrains Mono (metadata) variable WOFF2 subsets
 - PWA: manifest, service worker, offline page, PNG icons
 
 ## Run it
@@ -17,7 +17,7 @@ Live: **https://tauseef-khan.is-a.dev/**
 ```bash
 npm install
 npm run dev      # local dev server
-npm run build    # type-check and build to dist/
+npm run build    # type-check, build, SSR-build, and prerender to dist/
 npm run preview  # preview the production build
 npm run lint     # oxlint
 npm run data:refresh  # refresh data/github.json from the GitHub API
@@ -59,12 +59,13 @@ data/
   github.json              daily GitHub snapshot
 scripts/
   refresh-github.mjs       builds the GitHub snapshot
+  prerender.mjs            injects the SSR build into dist/index.html
 .github/workflows/
   deploy.yml               builds and deploys to GitHub Pages on push to main
   refresh-github.yml       refreshes data/github.json daily and commits changes
 public/
   certificates/            original certificate documents (10 PDF, 2 image)
-  fonts/                   self-hosted WOFF2 files
+  fonts/                   Bricolage Grotesque, Archivo, JetBrains Mono WOFF2 subsets
   icons/                   PWA icons (192, 512, maskable, Apple touch)
   projects/                project preview images and real screenshots
   manifest.webmanifest     installable app metadata
@@ -74,11 +75,11 @@ public/
   favicon.svg, og.png      identity and social preview
 src/
   App.tsx                  page composition
-  components/              Header, Hero, FeaturedWork, ArchiveWork, Services, Skills,
-                           About, BuildLog, Credentials, Contact, Footer, motion helpers
+  components/              Ticker, Header, Hero, FeaturedWork, ArchiveWork, Services, Skills,
+                           About, BuildLog, Credentials, Contact, Footer, Intro, motion helpers
   data/profile.ts          site copy, certificates, services, toolkit, build log
-  hooks/                   theme, reveal
-  index.css                design tokens, dark mode, layout, motion, responsive rules
+  hooks/                   theme, reveal, marquee pause
+  index.css                design tokens, fields, dark mode, layout, motion, responsive rules
   lib/github.ts            snapshot types, curated-repo filter, auto-listing, commits
   lib/projects.ts          typed loader for data/projects.json
   lib/links.ts             external-link helpers
@@ -87,21 +88,22 @@ src/
 
 ## Motion and accessibility
 
-- One-time intro under 1.2 seconds, skippable by click, key, or the Skip intro button; skipped for reduced-motion users.
-- One ambient hero orbit; no canvas, no scroll hijacking, no animation libraries.
+- One-time intro curtain under 1.2 seconds, skippable by click, key, or the Skip intro button; skipped for reduced-motion users.
+- Hero name rises on load with an offset coral ghost plate, a slowly spinning circular text badge, magnetic primary CTA, and count-up stats.
+- Ticker and skills marquee use dual-copy CSS loops, paused on interaction by `useMarqueePause`.
 - Horizontal featured rail with snap, drag/swipe, arrow controls, keyboard focus, and scroll progress.
-- CSS reveal pass via `IntersectionObserver`; count-up hero and build-log stats; marquee; magnetic primary CTA; filter transition.
-- Only `transform`, `opacity`, and `translate` are animated. `prefers-reduced-motion: reduce` disables the intro, marquee, orbit spin, reveals, and smooth scrolling.
-- Light and dark themes persist in `localStorage`; contrast is AA in both themes.
+- CSS reveal pass via `IntersectionObserver`; archive filter transition; scroll-driven About word reveal as a progressive tier only where `animation-timeline: view()` is supported.
+- Only `transform`, `opacity`, `translate`, and color/border transitions are animated. `prefers-reduced-motion: reduce` disables the intro, marquees, spin, reveals, magnetic pull, and smooth scrolling, and shows all content.
+- Light and dark themes persist in `localStorage`; contrast is AA in both themes and across the blue, coral, and ink fields.
 - Touch targets are 48px for primary controls on small screens; safe-area insets and `dvh` are handled.
-- JS budget: ~86 KB gzip for the whole app; CSS ~12 KB gzip.
+- JS budget: ~83 KB gzip for the whole app; CSS ~12 KB gzip.
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and
-publishes `dist/` to GitHub Pages. The custom domain is configured through
-`public/CNAME`. The build also copies `data/projects.json` and `data/github.json`
-to `dist/data/`.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site,
+prerenders it, and publishes `dist/` to GitHub Pages. The custom domain is configured
+through `public/CNAME`. The build also copies `data/projects.json` and
+`data/github.json` to `dist/data/`.
 
 Repository settings: **Settings → Pages → Source: GitHub Actions**. The refresh
 workflow uses the default `GITHUB_TOKEN` with `contents: write` and commits

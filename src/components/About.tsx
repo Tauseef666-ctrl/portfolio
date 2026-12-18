@@ -1,12 +1,16 @@
+import type { CSSProperties } from "react";
 import { education, site } from "../data/profile";
 import { externalLinkProps } from "../lib/links";
 import { github } from "../lib/github";
 import { ArrowUpRight, Github, Linkedin, Mail, MapPin } from "./Icons";
 import { SectionHead } from "./SectionHead";
 
+const lead =
+  "I'm Tauseef Khan. I live in Bahraich, Uttar Pradesh, and I'm studying for a Diploma in Computer Science & Engineering through BTEUP — third semester, lateral entry.";
+
 export function About() {
   return (
-    <section id="about" className="section about-v2">
+    <section id="about" className="section about">
       <div className="container">
         <SectionHead
           title="The person behind the index."
@@ -14,12 +18,14 @@ export function About() {
           meta="About"
         />
 
-        <div className="about-v2__grid">
-          <div className="about-v2__copy">
-            <p className="about-v2__drop">
-              I'm Tauseef Khan. I live in Bahraich, Uttar Pradesh, and I'm studying for a
-              Diploma in Computer Science & Engineering through BTEUP — third semester,
-              lateral entry.
+        <div className="about__grid">
+          <div className="about__copy">
+            <p className="about__lead" data-reveal-words>
+              {lead.split(" ").map((word, index) => (
+                <span key={`${word}-${index}`}>
+                  <span style={{ "--i": index } as CSSProperties}>{word}</span>{" "}
+                </span>
+              ))}
             </p>
             <p>
               Most of what I know about software came from building small things in public and
@@ -37,7 +43,7 @@ export function About() {
               metadata, and a deploy that still works when the repository goes quiet.
             </p>
 
-            <div className="about-v2__links">
+            <div className="about__links">
               <a href={site.github} {...externalLinkProps(site.github)}>
                 <Github /> GitHub
               </a>
@@ -50,53 +56,58 @@ export function About() {
             </div>
           </div>
 
-          <aside className="about-v2__facts">
-            <h3>At a glance</h3>
-            <dl>
-              <div>
-                <dt>Based</dt>
-                <dd>
-                  <MapPin /> {site.location}
-                </dd>
-              </div>
-              <div>
-                <dt>Studying</dt>
-                <dd>
-                  {education.credential}, {education.board} · {education.semester} ·{" "}
-                  {education.entry}
-                </dd>
-              </div>
-              <div>
-                <dt>Publishing since</dt>
-                <dd>
-                  {new Intl.DateTimeFormat("en-GB", {
-                    month: "long",
-                    year: "numeric",
-                    timeZone: "UTC",
-                  }).format(new Date(github.user.createdAt))}
-                </dd>
-              </div>
-              <div>
-                <dt>Availability</dt>
-                <dd>{site.availability}</dd>
-              </div>
-              <div>
-                <dt>Résumé</dt>
-                <dd>Not published yet.</dd>
-              </div>
-            </dl>
+          <aside className="about__side">
+            <section className="about__facts" data-reveal>
+              <h3>At a glance</h3>
+              <dl>
+                <div>
+                  <dt>Based</dt>
+                  <dd>
+                    <MapPin /> {site.location}
+                  </dd>
+                </div>
+                <div>
+                  <dt>Studying</dt>
+                  <dd>
+                    {education.credential}, {education.board} · {education.semester} ·{" "}
+                    {education.entry}
+                  </dd>
+                </div>
+                <div>
+                  <dt>Publishing since</dt>
+                  <dd>
+                    {new Intl.DateTimeFormat("en-GB", {
+                      month: "long",
+                      year: "numeric",
+                      timeZone: "UTC",
+                    }).format(new Date(github.user.createdAt))}
+                  </dd>
+                </div>
+                <div>
+                  <dt>Availability</dt>
+                  <dd>{site.availability}</dd>
+                </div>
+                <div>
+                  <dt>Résumé</dt>
+                  <dd>Not published yet.</dd>
+                </div>
+              </dl>
+            </section>
 
-            <div className="about-v2__colophon">
-              <p className="mono">Colophon</p>
+            <section className="about__colophon" data-reveal>
+              <p className="about__colophon-label">Colophon</p>
               <p>
                 React 19, TypeScript, and hand-written CSS. Fonts are self-hosted. No template,
                 no analytics, no tracking scripts. The GitHub numbers are a daily snapshot from a
                 read-only Action.
               </p>
-              <a href="https://github.com/Tauseef666-ctrl/portfolio" {...externalLinkProps("https://github.com/Tauseef666-ctrl/portfolio")}>
+              <a
+                href="https://github.com/Tauseef666-ctrl/portfolio"
+                {...externalLinkProps("https://github.com/Tauseef666-ctrl/portfolio")}
+              >
                 Read the source <ArrowUpRight />
               </a>
-            </div>
+            </section>
           </aside>
         </div>
       </div>

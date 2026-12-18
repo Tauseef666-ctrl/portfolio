@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { capabilities, languages, toolkit } from "../data/profile";
 import { externalLinkProps } from "../lib/links";
 import { ArrowUpRight } from "./Icons";
@@ -17,7 +18,7 @@ const marquee = [
 
 export function Skills() {
   return (
-    <section id="skills" className="section skills-v2">
+    <section id="skills" className="section skills panel--ink">
       <div className="container">
         <SectionHead
           title="Evidence, not percentages."
@@ -25,9 +26,14 @@ export function Skills() {
           meta="Capabilities & tools"
         />
 
-        <div className="capability-list capability-list--v2">
+        <div className="capabilities">
           {capabilities.map((capability, index) => (
-            <article className="capability" key={capability.id}>
+            <article
+              className="capability"
+              key={capability.id}
+              data-reveal
+              style={{ "--reveal-delay": `${index * 50}ms` } as CSSProperties}
+            >
               <span className="capability__index" aria-hidden="true">
                 {String(index + 1).padStart(2, "0")}
               </span>
@@ -51,7 +57,7 @@ export function Skills() {
           ))}
         </div>
 
-        <div className="skills-marquee" aria-hidden="true">
+        <div className="skills-marquee" aria-hidden="true" data-marquee>
           <div className="skills-marquee__track">
             {[0, 1].map((copy) => (
               <span key={copy}>
@@ -64,19 +70,33 @@ export function Skills() {
         </div>
 
         <div className="skills-toolkit">
-          <section className="skills-toolkit__block">
+          <section className="skills-toolkit__block" data-reveal>
             <h3>Languages</h3>
             <dl className="language-list">
               {languages.map((language) => (
-                <div key={language.name}>
+                <div className="language-item" key={language.name}>
                   <dt>{language.name}</dt>
-                  <dd>{language.note}</dd>
+                  <dd>
+                    <p>{language.note}</p>
+                    <div className="language-item__links">
+                      {language.links.map((link) => (
+                        <a
+                          key={link.label}
+                          href={link.href}
+                          {...externalLinkProps(link.href)}
+                        >
+                          {link.label}
+                          <ArrowUpRight />
+                        </a>
+                      ))}
+                    </div>
+                  </dd>
                 </div>
               ))}
             </dl>
           </section>
 
-          <div className="skills-toolkit__groups">
+          <div className="skills-toolkit__groups" data-reveal>
             {toolkit.map((group) => (
               <section key={group.group}>
                 <h3>{group.group}</h3>

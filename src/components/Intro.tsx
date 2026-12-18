@@ -59,9 +59,12 @@ export function Intro() {
         Skip intro
       </button>
       <div className="intro__mark">
-        <p className="intro__eyebrow">Tauseef Khan · Bahraich, India</p>
-        <p className="intro__word">Field notes</p>
-        <p className="intro__sub">Portfolio · 2026</p>
+        <p className="intro__eyebrow">Portfolio — 2026</p>
+        <p className="intro__word">
+          Tauseef
+          <em>Khan</em>
+        </p>
+        <p className="intro__sub">Web · Android · Desktop · Bahraich, India</p>
         <span className="intro__rule" aria-hidden="true" />
       </div>
     </div>

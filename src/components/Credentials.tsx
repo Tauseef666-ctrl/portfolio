@@ -11,7 +11,7 @@ const groups: { type: Certificate["type"]; label: string }[] = [
 
 export function Credentials() {
   return (
-    <section id="credentials" className="section credentials-section">
+    <section id="credentials" className="section credentials panel--blue">
       <div className="container">
         <SectionHead
           title="Credentials"
@@ -20,7 +20,7 @@ export function Credentials() {
         />
 
         <div className="credentials-edu" data-reveal>
-          <p className="mono">Education</p>
+          <p className="credentials-edu__label">Education</p>
           <div>
             <h3>{education.credential}</h3>
             <p>

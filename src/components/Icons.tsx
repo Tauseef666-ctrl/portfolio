@@ -164,3 +164,14 @@ export function MapPin(props: IconProps) {
     </svg>
   );
 }
+
+export function Asterisk(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M12 2v20" />
+      <path d="M2 12h20" />
+      <path d="m4.9 4.9 14.2 14.2" />
+      <path d="m19.1 4.9-14.2 14.2" />
+    </svg>
+  );
+}

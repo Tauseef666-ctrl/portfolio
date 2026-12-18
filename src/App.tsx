@@ -11,10 +11,13 @@ import { Intro } from "./components/Intro";
 import { ScrollProgress } from "./components/ScrollProgress";
 import { Services } from "./components/Services";
 import { Skills } from "./components/Skills";
+import { Ticker } from "./components/Ticker";
+import { useMarqueePause } from "./hooks/useMarqueePause";
 import { useReveal } from "./hooks/useReveal";
 
 export default function App() {
   useReveal();
+  useMarqueePause();
 
   return (
     <>
@@ -23,6 +26,7 @@ export default function App() {
       </a>
       <Intro />
       <ScrollProgress />
+      <Ticker />
       <Header />
       <main id="main">
         <Hero />
