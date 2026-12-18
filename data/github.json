@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:41:50.462Z",
+  "generatedAt": "2026-12-18T09:28:51.732Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef khan",
@@ -18,6 +18,21 @@
   },
   "repos": [
     {
+      "name": "portfolio",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "pushedAt": "2026-12-18T06:28:19Z",
+      "createdAt": "2026-08-10T06:04:41Z",
+      "updatedAt": "2026-12-18T07:28:23Z",
+      "topics": []
+    },
+    {
       "name": "Tauseef666-ctrl",
       "description": "Developer dashboard - GitHub profile for Tauseef Khan",
       "language": "",
@@ -27,24 +42,24 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-17T05:42:59Z",
+      "pushedAt": "2026-12-18T05:10:09Z",
       "createdAt": "2026-08-30T15:08:32Z",
       "updatedAt": "2026-09-14T04:37:35Z",
       "topics": []
     },
     {
-      "name": "portfolio",
-      "description": "",
-      "language": "CSS",
-      "stars": 1,
+      "name": "Stylus",
+      "description": "An Android application for seamless music streaming",
+      "language": "",
+      "stars": 0,
       "forks": 0,
-      "fork": false,
+      "fork": true,
       "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-16T18:09:41Z",
-      "createdAt": "2026-08-10T06:04:41Z",
-      "updatedAt": "2026-12-16T04:41:53Z",
+      "homepage": "https://vitune.app",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
+      "pushedAt": "2026-12-17T17:36:40Z",
+      "createdAt": "2026-12-03T15:28:40Z",
+      "updatedAt": "2026-12-10T13:06:21Z",
       "topics": []
     },
     {
@@ -139,21 +154,6 @@
       "pushedAt": "2026-12-12T16:54:48Z",
       "createdAt": "2026-12-09T18:52:30Z",
       "updatedAt": "2026-12-09T18:56:44Z",
-      "topics": []
-    },
-    {
-      "name": "Stylus",
-      "description": "An Android application for seamless music streaming",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "homepage": "https://vitune.app",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
-      "pushedAt": "2026-12-10T13:14:40Z",
-      "createdAt": "2026-12-03T15:28:40Z",
-      "updatedAt": "2026-12-10T13:06:21Z",
       "topics": []
     },
     {
@@ -256,7 +256,7 @@
       "description": "BTEUP CSE study hub — official lateral-entry diploma syllabus (Foundation + Sem 3–6) mapped to click-to-play YouTube videos, verified one-shots, playlists, chapter notes with PDF export, labs and quizzes.",
       "language": "TypeScript",
       "stars": 2,
-      "forks": 1,
+      "forks": 0,
       "fork": false,
       "archived": false,
       "homepage": "https://2nd-year-lateral.vercel.app/",
@@ -502,12 +502,12 @@
   ],
   "latestCommits": [
     {
-      "sha": "caa6031",
-      "message": "feat: prerender Field Notes, refresh live data and tighten assets/PWA",
+      "sha": "0e4c698",
+      "message": "Redesign portfolio as Chromatic Press print-sheet",
       "repo": "portfolio",
       "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/caa603160fd62415046a427868bae4ea46120062",
-      "date": "2026-12-16T18:09:30Z"
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/0e4c698c082762299aed217cec2839ef901d9902",
+      "date": "2026-12-18T06:22:12Z"
     },
     {
       "sha": "2ff984d",
@@ -574,12 +574,12 @@
       "date": "2026-12-07T12:31:42Z"
     },
     {
-      "sha": "",
-      "message": "Created branch port/cross-platform",
-      "repo": "Stylus",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/Stylus",
-      "url": "https://github.com/Tauseef666-ctrl/Stylus",
-      "date": "2026-12-03T15:29:53Z"
+      "sha": "060acbc",
+      "message": "feat(papers): add 2026 Applied Physics-I and DBMS PYQs from Telegram",
+      "repo": "2nd-year-lateral",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/2nd-year-lateral",
+      "url": "https://github.com/Tauseef666-ctrl/2nd-year-lateral/commit/060acbc70581025001cb0817b4840a5c36683be9",
+      "date": "2026-11-30T13:10:58Z"
     }
   ]
 }
