@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:05:02.555Z",
+  "generatedAt": "2026-12-20T09:15:49.100Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef khan",
@@ -18,21 +18,6 @@
   },
   "repos": [
     {
-      "name": "Stylus",
-      "description": "An Android application for seamless music streaming",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "homepage": "https://vitune.app",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
-      "pushedAt": "2026-12-19T07:27:16Z",
-      "createdAt": "2026-12-03T15:28:40Z",
-      "updatedAt": "2026-12-10T13:06:21Z",
-      "topics": []
-    },
-    {
       "name": "Tauseef666-ctrl",
       "description": "Developer dashboard - GitHub profile for Tauseef Khan",
       "language": "",
@@ -42,10 +27,33 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-19T04:59:59Z",
+      "pushedAt": "2026-12-20T04:51:14Z",
       "createdAt": "2026-08-30T15:08:32Z",
       "updatedAt": "2026-09-14T04:37:35Z",
       "topics": []
+    },
+    {
+      "name": "Stylus",
+      "description": "A cross-platform YouTube Music client for Android, Linux and Windows",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "homepage": "https://tauseef666-ctrl.github.io/Stylus/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
+      "pushedAt": "2026-12-20T04:48:11Z",
+      "createdAt": "2026-12-03T15:28:40Z",
+      "updatedAt": "2026-12-20T04:48:28Z",
+      "topics": [
+        "android",
+        "compose-desktop",
+        "kotlin",
+        "linux",
+        "music-player",
+        "windows",
+        "youtube-music"
+      ]
     },
     {
       "name": "portfolio",
@@ -57,7 +65,7 @@
       "archived": false,
       "homepage": "",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-18T09:28:52Z",
+      "pushedAt": "2026-12-19T09:05:03Z",
       "createdAt": "2026-08-10T06:04:41Z",
       "updatedAt": "2026-12-18T07:28:23Z",
       "topics": []
@@ -502,12 +510,12 @@
   ],
   "latestCommits": [
     {
-      "sha": "e916444",
+      "sha": "0f0ef42",
       "message": "chore: refresh GitHub snapshot",
       "repo": "portfolio",
       "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/e916444c86e8be16357a29f749fea57a0a709987",
-      "date": "2026-12-18T09:28:51Z"
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/0f0ef42e16c3ca67eaab31b4438dada42830ec95",
+      "date": "2026-12-19T09:05:02Z"
     },
     {
       "sha": "2ff984d",
