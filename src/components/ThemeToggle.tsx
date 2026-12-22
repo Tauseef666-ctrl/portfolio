@@ -9,7 +9,13 @@ export function ThemeToggle() {
     <button
       className="theme-toggle"
       type="button"
-      onClick={toggle}
+      onClick={(event) => {
+        const rect = event.currentTarget.getBoundingClientRect();
+        toggle({
+          x: rect.left + rect.width / 2,
+          y: rect.top + rect.height / 2,
+        });
+      }}
       aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
       title={dark ? "Light mode" : "Dark mode"}
     >

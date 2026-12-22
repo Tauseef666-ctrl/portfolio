@@ -1,5 +1,6 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
+import { flushSync } from "react-dom";
 import type { ArchiveProject } from "../data/profile";
 import { autoProjects } from "../lib/github";
 import { externalLinkProps } from "../lib/links";
@@ -15,13 +16,81 @@ const filters: Filter[] = ["All", "Web", "Android", "Desktop", "Learning"];
 
 const allProjects: ArchiveProject[] = [...archive, ...autoProjects];
 
+type ViewTransitionDocument = Document & {
+  startViewTransition?: (update: () => void) => {
+    finished: Promise<void>;
+    ready?: Promise<void>;
+    updateCallbackDone?: Promise<void>;
+    skipTransition?: () => void;
+  };
+};
+
+let transitionId = 0;
+let skipActive: (() => void) | null = null;
+
 export function ArchiveWork() {
   const [filter, setFilter] = useState<Filter>("All");
+  const activeFilter = useRef<Filter>("All");
 
   const visible = useMemo(
     () => (filter === "All" ? allProjects : allProjects.filter((project) => project.focus === filter)),
     [filter],
   );
+
+  useEffect(() => {
+    return () => document.documentElement.classList.remove("archive-vt");
+  }, []);
+
+  const applyFilter = (next: Filter) => {
+    if (next === activeFilter.current) return;
+    activeFilter.current = next;
+    const root = document.documentElement;
+    const doc = document as ViewTransitionDocument;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (root.classList.contains("archive-vt") || skipActive) {
+      transitionId++;
+      root.classList.remove("archive-vt");
+      try {
+        skipActive?.();
+      } catch {
+        // The browser may have already finished the transition.
+      }
+      skipActive = null;
+      setFilter(next);
+      return;
+    }
+
+    if (!doc.startViewTransition || reduce) {
+      setFilter(next);
+      return;
+    }
+
+    root.classList.add("archive-vt");
+    const id = ++transitionId;
+    const finish = () => {
+      if (id !== transitionId) return;
+      skipActive = null;
+      root.classList.remove("archive-vt");
+    };
+
+    try {
+      const transition = doc.startViewTransition(() => {
+        if (id !== transitionId) return;
+        flushSync(() => setFilter(next));
+      });
+      skipActive = () => transition.skipTransition?.();
+      // A skipped transition rejects `ready` (and `updateCallbackDone`); handle
+      // them so cancellation never surfaces as an unhandled rejection.
+      transition.ready?.catch(() => undefined);
+      transition.updateCallbackDone?.catch(() => undefined);
+      transition.finished.then(finish, finish);
+    } catch {
+      skipActive = null;
+      finish();
+      setFilter(next);
+    }
+  };
 
   const counts = useMemo(() => {
     const map = new Map<Filter, number>([["All", allProjects.length]]);
@@ -50,7 +119,7 @@ export function ArchiveWork() {
                 key={item}
                 type="button"
                 aria-pressed={filter === item}
-                onClick={() => setFilter(item)}
+                onClick={() => applyFilter(item)}
                 disabled={counts.get(item) === 0}
               >
                 {item}
@@ -71,7 +140,12 @@ export function ArchiveWork() {
                 className="archive-item"
                 id={`archive-${project.id}`}
                 key={project.id}
-                style={{ "--i": index } as CSSProperties}
+                style={
+                  {
+                    "--i": index,
+                    "--vt-name": `archive-${project.id}`,
+                  } as CSSProperties
+                }
               >
                 <summary>
                   <span className="archive-item__index" aria-hidden="true">

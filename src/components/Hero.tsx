@@ -3,6 +3,7 @@ import { github } from "../lib/github";
 import { externalLinkProps } from "../lib/links";
 import { CountUp } from "./CountUp";
 import { ArrowDown, Asterisk, Github, Linkedin, Mail, MapPin } from "./Icons";
+import { LocalClock } from "./LocalClock";
 import { MagneticLink } from "./MagneticLink";
 
 const snapshot = new Intl.DateTimeFormat("en-GB", {
@@ -14,7 +15,13 @@ const snapshot = new Intl.DateTimeFormat("en-GB", {
 
 export function Hero() {
   return (
-    <section id="top" className="hero" aria-labelledby="hero-title">
+    <section
+      id="top"
+      className="hero"
+      aria-labelledby="hero-title"
+      data-parallax
+      data-spotlight
+    >
       <div className="hero__dots" aria-hidden="true" />
       <div className="container hero__inner">
         <div className="hero__stage">
@@ -42,7 +49,8 @@ export function Hero() {
               </defs>
               <text>
                 <textPath href="#hero-badge-path" startOffset="0">
-                  OPEN TO FREELANCE WORK · BAHRAICH, INDIA · WEB · ANDROID · DESKTOP ·
+                  OPEN TO FREELANCE WORK · BAHRAICH, INDIA · WEB · ANDROID ·
+                  DESKTOP ·
                 </textPath>
               </text>
             </svg>
@@ -99,7 +107,8 @@ export function Hero() {
               <div>
                 <dt>Studying</dt>
                 <dd>
-                  {education.board} · {education.credential} · {education.semester}
+                  {education.board} · {education.credential} ·{" "}
+                  {education.semester}
                 </dd>
               </div>
               <div>
@@ -113,7 +122,7 @@ export function Hero() {
             <div className="hero__slip-foot" aria-hidden="true">
               <span>27.57° N</span>
               <span>81.59° E</span>
-              <span>Press run 01</span>
+              <LocalClock />
             </div>
           </aside>
         </div>

@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { contact, site } from "../data/profile";
 import { externalLinkProps } from "../lib/links";
 import { ArrowUpRight, Asterisk, Github, Linkedin, Mail, MapPin } from "./Icons";
@@ -7,7 +8,7 @@ export function Contact() {
     <section id="contact" className="section contact panel--ink">
       <Asterisk className="contact__star" aria-hidden="true" />
       <div className="container">
-        <div className="contact__top">
+        <div className="contact__top" data-reveal>
           <h2 className="contact__title">{contact.heading}</h2>
           <a className="contact__email" href={`mailto:${site.email}`}>
             {site.email}
@@ -15,7 +16,11 @@ export function Contact() {
           </a>
         </div>
 
-        <div className="contact__grid">
+        <div
+          className="contact__grid"
+          data-reveal
+          style={{ "--reveal-delay": "110ms" } as CSSProperties}
+        >
           <div className="contact__main">
             <p className="contact__note">{contact.note}</p>
             <p className="contact__reply">{contact.replyNote}</p>

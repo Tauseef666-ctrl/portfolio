@@ -2,7 +2,7 @@
    Network-first for pages, stale-while-revalidate for same-origin assets.
    Certificate PDFs stay network-only so large files never fill the cache. */
 
-const CACHE = "tk-press-v4";
+const CACHE = "tk-press-v5";
 const SHELL = [
   "./",
   "./offline.html",

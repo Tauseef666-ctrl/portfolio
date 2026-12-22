@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { buildLog, certificates, site } from "../data/profile";
 import { github, latestCommits } from "../lib/github";
 import { externalLinkProps } from "../lib/links";
@@ -60,7 +61,14 @@ export function BuildLog() {
         <div className="build__grid">
           <div className="timeline">
             {buildLog.map((entry, index) => (
-              <article className="timeline-item" key={entry.period} data-reveal>
+              <article
+                className="timeline-item"
+                key={entry.period}
+                data-reveal
+                style={
+                  { "--reveal-delay": `${Math.min(index, 5) * 55}ms` } as CSSProperties
+                }
+              >
                 <p className="timeline-item__period">{entry.period}</p>
                 <div className="timeline-item__body">
                   <span className="timeline-item__index" aria-hidden="true">

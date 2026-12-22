@@ -10,8 +10,9 @@ generic card grids. Dark mode is the same press after hours: deep blue-black pap
 lifted chromatic fields.
 
 No decorative color gradients, glass, glow, emoji icons, stock illustrations, generic
-blobs, or template cards. No portrait, fake loading spinner, custom cursor, or scroll
-hijacking. Halftone dot patterns are hard-stop radial repeats, not washes.
+blobs, or template cards. No portrait, fake loading spinner, cursor replacement, or scroll
+hijacking. A fine-pointer registration ring may trail the native cursor without hiding it.
+Halftone dot patterns are hard-stop radial repeats, not washes.
 
 ## Audience
 
@@ -113,7 +114,8 @@ Rules:
    Escape/outside-click dismissal.
 4. **Hero** — oversized two-line name with coral ghost misregistration, rotating circular
    "open to freelance work" badge, statement, intro, See the work / Hire me, GitHub /
-   LinkedIn / email links, specimen-sheet facts, live GitHub counts, snapshot source.
+   LinkedIn / email links, specimen-sheet facts with a live IST clock, live GitHub counts,
+   snapshot source.
 5. **Featured work** — cobalt field; four case-file plates (Space Research Platform,
    CyberSec Hub, Noorul Quran, Python Learn App) in a horizontal snap rail with browser and
    phone frames, real screenshots, problem / built / proof / stack / links, and arrow controls
@@ -149,18 +151,28 @@ Rules:
 - Ticker and skills marquee: seamless dual-copy CSS `translateX(-50%)` loops; paused on
   hover/focus/touch via `useMarqueePause`.
 - Hero: lines rise on load; ghost "Khan" plate sits offset behind the solid blue word;
-  circular text badge spins slowly; one magnetic primary CTA; count-up stats.
-- Featured rail: CSS scroll snap, drag/swipe, arrows, and a progress bar.
-- Archive: short enter animation on filter change; capability headings shift color on hover.
+  circular text badge spins slowly; one magnetic primary CTA; count-up stats. Fine pointers
+  get a soft coral spotlight, shallow ghost/slip/badge parallax, and a trailing registration
+  ring that never replaces the native cursor. A live IST clock ticks on the specimen slip.
+- Featured rail: CSS scroll snap, mouse drag, swipe, keyboard arrows/Home/End, arrows with
+  live count swap, and a scroll-linked progress bar. Desktop plates tilt subtly with a soft
+  glare following the pointer.
+- Archive: filter changes morph items with same-document View Transitions where supported
+  (instant swap fallback); items enter with a capped stagger; `<details>` opens with smooth
+  height/opacity via `::details-content` where supported; an open item gets an accent edge.
+- Theme: toggle uses a circular View Transition reveal from the button when supported;
+  rapid toggles invert live state and clean up the in-flight transition.
 - About: scroll-driven word reveal via `animation-timeline: view()` only where supported
   and only when motion is allowed; otherwise fully visible.
 - Sections: reveal pass via `IntersectionObserver`; hidden state only after
-  `html.reveal-ready`, so prerendered/no-JS content is never stuck invisible.
-- Animate `transform`, `opacity`, `translate`, and color/border transitions only.
+  `html.reveal-ready`, so prerendered/no-JS content is never stuck invisible. Build log
+  timeline and contact blocks stagger in.
+- Animate `transform`, `opacity`, `translate`, `clip-path`, and color/border transitions only.
 - Reduced-motion tiers:
   1. Default: full motion.
   2. `prefers-reduced-motion: reduce`: intro and marquee hidden, spin/loop/reveal animations
-     off, magnetic pull off, all content visible, smooth scroll disabled.
+     off, magnetic/pointer/cursor effects off, View Transitions skipped, details open
+     instantly, all content visible, smooth scroll disabled.
   3. Scroll-driven word reveal is a progressive tier gated by
      `@supports (animation-timeline: view())` and `no-preference`.
 
@@ -171,10 +183,10 @@ Rules:
 - Hand-written CSS custom properties; native `<details>` and smooth scrolling.
 - Self-host fonts; preload Bricolage Grotesque and Archivo.
 - Lazy-load screenshots below the fold with explicit dimensions; WebP assets.
-- PWA manifest, service worker (`tk-press-v4` cache, precaching the shell and hashed bundles on
+- PWA manifest, service worker (`tk-press-v5` cache, precaching the shell and hashed bundles on
   install), offline page, maskable icons; network-first pages, stale-while-revalidate assets,
   network-only certificate PDFs.
-- Budgets: animation JS 0 KB (CSS/IntersectionObserver); initial JS under 150 KB gzip
-  (currently ~83 KB); CSS ~12 KB gzip.
+- Budgets: animation libraries 0 KB; initial JS under 150 KB gzip (currently ~85 KB); CSS
+  ~13.4 KB gzip.
 - Target: no horizontal scroll at 320px, keyboard-accessible throughout, 48px primary
   touch targets on small screens, Lighthouse 95+ performance/accessibility/SEO, WCAG AA.

@@ -29,10 +29,10 @@ Node 20.19+ or 22.12+ is required by Vite 8.
 
 Project data and site copy are split across three files:
 
-| What to change | Where |
-| --- | --- |
-| Featured four and curated archive | `data/projects.json` |
-| Live GitHub snapshot (counts, repos, recent commits) | `data/github.json` |
+| What to change                                                                                    | Where                 |
+| ------------------------------------------------------------------------------------------------- | --------------------- |
+| Featured four and curated archive                                                                 | `data/projects.json`  |
+| Live GitHub snapshot (counts, repos, recent commits)                                              | `data/github.json`    |
 | Identity, contact, education, services, capabilities, languages, toolkit, build log, certificates | `src/data/profile.ts` |
 
 `data/projects.json` stores the four featured projects and 18 curated archive
@@ -69,16 +69,17 @@ public/
   icons/                   PWA icons (192, 512, maskable, Apple touch)
   projects/                project preview images and real screenshots
   manifest.webmanifest     installable app metadata
-  sw.js                    offline shell service worker
+  sw.js                    offline shell service worker (`tk-press-v5` cache)
   offline.html             offline fallback page
   robots.txt, sitemap.xml  crawler metadata
   favicon.svg, og.png      identity and social preview
 src/
   App.tsx                  page composition
   components/              Ticker, Header, Hero, FeaturedWork, ArchiveWork, Services, Skills,
-                           About, BuildLog, Credentials, Contact, Footer, Intro, motion helpers
+                           About, BuildLog, Credentials, Contact, Footer, Intro, LocalClock,
+                           PressCursor, motion helpers
   data/profile.ts          site copy, certificates, services, toolkit, build log
-  hooks/                   theme, reveal, marquee pause
+  hooks/                   theme, reveal, marquee pause, press motion (spotlight, parallax, tilt)
   index.css                design tokens, fields, dark mode, layout, motion, responsive rules
   lib/github.ts            snapshot types, curated-repo filter, auto-listing, commits
   lib/projects.ts          typed loader for data/projects.json
@@ -89,14 +90,15 @@ src/
 ## Motion and accessibility
 
 - One-time intro curtain under 1.2 seconds, skippable by click, key, or the Skip intro button; skipped for reduced-motion users.
-- Hero name rises on load with an offset coral ghost plate, a slowly spinning circular text badge, magnetic primary CTA, and count-up stats.
-- Ticker and skills marquee use dual-copy CSS loops, paused on interaction by `useMarqueePause`.
-- Horizontal featured rail with snap, drag/swipe, arrow controls, keyboard focus, and scroll progress.
-- CSS reveal pass via `IntersectionObserver`; archive filter transition; scroll-driven About word reveal as a progressive tier only where `animation-timeline: view()` is supported.
-- Only `transform`, `opacity`, `translate`, and color/border transitions are animated. `prefers-reduced-motion: reduce` disables the intro, marquees, spin, reveals, magnetic pull, and smooth scrolling, and shows all content.
+- Hero name rises on load with an offset coral ghost plate, a slowly spinning circular text badge, magnetic primary CTA, count-up stats, and a live IST clock on the specimen slip. Fine pointers add a soft coral spotlight, shallow ghost/slip/badge parallax, and a trailing registration ring that never hides the native cursor.
+- Featured rail: CSS scroll snap, mouse drag and swipe, arrows, keyboard arrows/Home/End, live count, and a scroll-linked progress bar. Desktop plates tilt subtly with pointer-following glare.
+- Archive filter changes morph items with same-document View Transitions where supported (instant fallback), enter with a capped stagger, expand `<details>` smoothly through `::details-content`, and mark open items with an accent edge. Theme toggles use a circular View Transition from the button; rapid toggles cancel safely and commit the latest intent.
+- Ticker and skills marquee use dual-copy CSS loops, paused on interaction by `useMarqueePause`. Build log timeline and contact blocks stagger in on reveal.
+- CSS reveal pass via `IntersectionObserver`; scroll-driven About word reveal as a progressive tier only where `animation-timeline: view()` is supported.
+- Only `transform`, `opacity`, `translate`, `clip-path`, and color/border transitions are animated. `prefers-reduced-motion: reduce` disables the intro, marquees, spin, reveals, magnetic/pointer effects, trailing cursor, tilt, View Transitions, and smooth scrolling, opens details instantly, and shows all content.
 - Light and dark themes persist in `localStorage`; contrast is AA in both themes and across the blue, coral, and ink fields.
 - Touch targets are 48px for primary controls on small screens; safe-area insets and `dvh` are handled.
-- JS budget: ~83 KB gzip for the whole app; CSS ~12 KB gzip.
+- JS budget: ~85 KB gzip for the whole app; CSS ~13.4 KB gzip. No animation libraries.
 
 ## Deploy
 

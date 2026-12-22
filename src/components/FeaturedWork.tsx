@@ -1,3 +1,4 @@
+import type { CSSProperties, KeyboardEvent, MouseEvent, PointerEvent } from "react";
 import { useEffect, useRef, useState } from "react";
 import { externalLinkProps } from "../lib/links";
 import { featured } from "../lib/projects";
@@ -65,7 +66,12 @@ function PhoneFrame({ project }: { project: (typeof featured)[number] }) {
 
 function PythonCover() {
   return (
-    <div className="python-cover" role="img" aria-label="Python Learn App terminal cover">
+    <div
+      className="python-cover"
+      role="img"
+      aria-label="Python Learn App terminal cover"
+      data-tilt
+    >
       <div className="python-cover__top">
         <span>python-learn-app</span>
         <span>APK · 5.5 MB</span>
@@ -92,8 +98,29 @@ function PythonCover() {
   );
 }
 
+function railStart(node: HTMLDivElement) {
+  const padding = parseFloat(window.getComputedStyle(node).paddingLeft) || 0;
+  return node.getBoundingClientRect().left + padding;
+}
+
+function nearestCard(node: HTMLDivElement, cards: HTMLElement[]) {
+  const left = railStart(node);
+  let closest = 0;
+  let distance = Infinity;
+  cards.forEach((card, index) => {
+    const next = Math.abs(card.getBoundingClientRect().left - left);
+    if (next < distance) {
+      distance = next;
+      closest = index;
+    }
+  });
+  return closest;
+}
+
 export function FeaturedWork() {
   const rail = useRef<HTMLDivElement>(null);
+  const barFill = useRef<HTMLSpanElement>(null);
+  const drag = useRef({ active: false, moved: false, pointerId: -1, startX: 0, startLeft: 0 });
   const [active, setActive] = useState(0);
 
   useEffect(() => {
@@ -103,17 +130,13 @@ export function FeaturedWork() {
     const update = () => {
       frame = 0;
       const cards = Array.from(node.children) as HTMLElement[];
-      const left = node.getBoundingClientRect().left;
-      let closest = 0;
-      let distance = Infinity;
-      cards.forEach((card, index) => {
-        const next = Math.abs(card.getBoundingClientRect().left - left);
-        if (next < distance) {
-          distance = next;
-          closest = index;
-        }
-      });
-      setActive(closest);
+      if (cards.length === 0) return;
+      setActive(nearestCard(node, cards));
+      const max = node.scrollWidth - node.clientWidth;
+      const ratio = max > 0 ? Math.min(1, Math.max(0, node.scrollLeft / max)) : 1;
+      const base = 1 / cards.length;
+      const fill = base + (1 - base) * ratio;
+      if (barFill.current) barFill.current.style.transform = `scaleX(${fill})`;
     };
     const onScroll = () => {
       if (!frame) frame = requestAnimationFrame(update);
@@ -128,21 +151,86 @@ export function FeaturedWork() {
     };
   }, []);
 
-  const go = (direction: number) => {
+  const scrollToIndex = (index: number) => {
     const node = rail.current;
     if (!node) return;
     const cards = Array.from(node.children) as HTMLElement[];
-    const index = Math.min(cards.length - 1, Math.max(0, active + direction));
-    const target = cards[index];
+    const target = cards[Math.min(cards.length - 1, Math.max(0, index))];
+    if (!target) return;
     node.scrollTo({
-      left:
-        node.scrollLeft +
-        target.getBoundingClientRect().left -
-        node.getBoundingClientRect().left,
+      left: node.scrollLeft + target.getBoundingClientRect().left - railStart(node),
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
         ? "auto"
         : "smooth",
     });
+  };
+
+  const go = (direction: number) => scrollToIndex(active + direction);
+
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      go(1);
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      go(-1);
+    } else if (event.key === "Home") {
+      event.preventDefault();
+      scrollToIndex(0);
+    } else if (event.key === "End") {
+      event.preventDefault();
+      scrollToIndex(featured.length - 1);
+    }
+  };
+
+  const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
+    const node = rail.current;
+    if (!node || event.pointerType !== "mouse" || event.button !== 0) return;
+    drag.current = {
+      active: true,
+      moved: false,
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startLeft: node.scrollLeft,
+    };
+  };
+
+  const onPointerMove = (event: PointerEvent<HTMLDivElement>) => {
+    const node = rail.current;
+    const state = drag.current;
+    if (!node || !state.active || state.pointerId !== event.pointerId) return;
+    const dx = event.clientX - state.startX;
+    if (!state.moved) {
+      if (Math.abs(dx) < 6) return;
+      state.moved = true;
+      node.classList.add("is-dragging");
+      try {
+        node.setPointerCapture(event.pointerId);
+      } catch {
+        // Pointer capture is optional; dragging still works without it.
+      }
+    }
+    event.preventDefault();
+    node.scrollLeft = state.startLeft - dx;
+  };
+
+  const finishDrag = (event: PointerEvent<HTMLDivElement>) => {
+    const node = rail.current;
+    const state = drag.current;
+    if (!node || !state.active || state.pointerId !== event.pointerId) return;
+    state.active = false;
+    if (!state.moved) return;
+    node.classList.remove("is-dragging");
+    if (node.hasPointerCapture(event.pointerId)) node.releasePointerCapture(event.pointerId);
+    const cards = Array.from(node.children) as HTMLElement[];
+    scrollToIndex(nearestCard(node, cards));
+  };
+
+  const onClickCapture = (event: MouseEvent<HTMLDivElement>) => {
+    if (!drag.current.moved) return;
+    event.preventDefault();
+    event.stopPropagation();
+    drag.current.moved = false;
   };
 
   return (
@@ -159,7 +247,7 @@ export function FeaturedWork() {
             <span className="mono">Case files</span> — drag, swipe, or use the arrows.
           </p>
           <div className="rail-controls">
-            <span className="rail-count" aria-hidden="true">
+            <span className="rail-count" aria-hidden="true" key={active}>
               {String(active + 1).padStart(2, "0")} / {String(featured.length).padStart(2, "0")}
             </span>
             <button type="button" onClick={() => go(-1)} disabled={active === 0} aria-label="Previous project">
@@ -182,12 +270,26 @@ export function FeaturedWork() {
         ref={rail}
         tabIndex={0}
         role="region"
-        aria-label="Featured projects — scroll or use the previous and next buttons"
+        aria-label="Featured projects — scroll, drag, or use the previous and next buttons"
+        onKeyDown={onKeyDown}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={finishDrag}
+        onPointerCancel={finishDrag}
+        onLostPointerCapture={finishDrag}
+        onClickCapture={onClickCapture}
+        onDragStart={(event) => event.preventDefault()}
       >
         {featured.map((project, index) => {
           const primary = project.links.live ?? project.links.code;
           return (
-            <article className="case-card" id={`featured-${project.id}`} key={project.id}>
+            <article
+              className="case-card"
+              id={`featured-${project.id}`}
+              key={project.id}
+              data-reveal
+              style={{ "--reveal-delay": `${index * 70}ms` } as CSSProperties}
+            >
               <div
                 className="case-card__visual"
                 data-index={String(index + 1).padStart(2, "0")}
@@ -200,6 +302,7 @@ export function FeaturedWork() {
                     href={primary}
                     {...externalLinkProps(primary ?? "")}
                     aria-label={`${project.name} — open ${new URL(primary ?? "").host}`}
+                    data-tilt
                   >
                     <BrowserFrame project={project} priority={index === 0} />
                     <PhoneFrame project={project} />
@@ -287,9 +390,8 @@ export function FeaturedWork() {
       <div className="container">
         <div className="rail-bar" aria-hidden="true">
           <span
-            style={{
-              transform: `scaleX(${(active + 1) / featured.length})`,
-            }}
+            ref={barFill}
+            style={{ transform: `scaleX(${1 / featured.length})` }}
           />
         </div>
       </div>
