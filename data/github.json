@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:26:15.311Z",
+  "generatedAt": "2026-12-22T10:03:37.364Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef khan",
@@ -7,16 +7,120 @@
     "location": null,
     "blog": "https://tauseef666-ctrl.github.io/portfolio/",
     "followers": 3,
-    "publicRepos": 25,
+    "publicRepos": 26,
     "createdAt": "2026-07-11T05:35:22Z",
     "htmlUrl": "https://github.com/Tauseef666-ctrl"
   },
   "totals": {
-    "publicRepos": 25,
-    "originalRepos": 21,
-    "projectRepos": 19
+    "publicRepos": 26,
+    "originalRepos": 22,
+    "projectRepos": 20
   },
   "repos": [
+    {
+      "name": "portfolio",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "pushedAt": "2026-12-22T09:03:46Z",
+      "createdAt": "2026-08-10T06:04:41Z",
+      "updatedAt": "2026-12-18T07:28:23Z",
+      "topics": []
+    },
+    {
+      "name": "NP-Desktop",
+      "description": "Free, open-source streaming client for Windows, Linux and Android TV - YouTube and more, no ads, no account. Kotlin Multiplatform, Compose, libVLC, in-process SABR media relay. By Tauseef Khan.",
+      "language": "Kotlin",
+      "stars": 2,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef666-ctrl.github.io/NP-Desktop/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
+      "pushedAt": "2026-12-22T08:23:12Z",
+      "createdAt": "2026-10-06T04:31:28Z",
+      "updatedAt": "2026-12-22T09:21:05Z",
+      "topics": [
+        "ad-free",
+        "android-tv",
+        "compose-desktop",
+        "compose-multiplatform",
+        "desktop-app",
+        "kotlin",
+        "kotlin-multiplatform",
+        "libre",
+        "linux",
+        "media-player",
+        "newpipe",
+        "np-desktop",
+        "open-source",
+        "privacy",
+        "streaming",
+        "video-player",
+        "vlc",
+        "windows",
+        "youtube",
+        "youtube-client"
+      ]
+    },
+    {
+      "name": "Tauseef666-ctrl",
+      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
+      "pushedAt": "2026-12-22T06:37:26Z",
+      "createdAt": "2026-08-30T15:08:32Z",
+      "updatedAt": "2026-09-14T04:37:35Z",
+      "topics": []
+    },
+    {
+      "name": "Tauseef666-ctrl.github.io",
+      "description": "Stylus public website files",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl.github.io",
+      "pushedAt": "2026-12-21T15:40:44Z",
+      "createdAt": "2026-12-21T15:28:07Z",
+      "updatedAt": "2026-12-21T15:31:49Z",
+      "topics": []
+    },
+    {
+      "name": "Stylus",
+      "description": "A cross-platform YouTube Music client for Android, Linux and Windows",
+      "language": "Kotlin",
+      "stars": 1,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "homepage": "https://tauseef666-ctrl.github.io/Stylus/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
+      "pushedAt": "2026-12-21T15:33:43Z",
+      "createdAt": "2026-12-03T15:28:40Z",
+      "updatedAt": "2026-12-21T19:48:51Z",
+      "topics": [
+        "android",
+        "compose-desktop",
+        "kotlin",
+        "linux",
+        "music-player",
+        "windows",
+        "youtube-music"
+      ]
+    },
     {
       "name": "PLANET-RESEARCH",
       "description": "Interactive 3D Space Research Platform",
@@ -33,21 +137,6 @@
       "topics": []
     },
     {
-      "name": "Tauseef666-ctrl",
-      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
-      "language": "",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-21T05:26:05Z",
-      "createdAt": "2026-08-30T15:08:32Z",
-      "updatedAt": "2026-09-14T04:37:35Z",
-      "topics": []
-    },
-    {
       "name": "ig-media",
       "description": "Public media host for @_.tausii._ Instagram posts and reels",
       "language": "HTML",
@@ -60,44 +149,6 @@
       "pushedAt": "2026-12-21T04:28:11Z",
       "createdAt": "2026-12-09T18:52:30Z",
       "updatedAt": "2026-12-09T18:56:44Z",
-      "topics": []
-    },
-    {
-      "name": "Stylus",
-      "description": "A cross-platform YouTube Music client for Android, Linux and Windows",
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "homepage": "https://tauseef666-ctrl.github.io/Stylus/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
-      "pushedAt": "2026-12-20T13:54:17Z",
-      "createdAt": "2026-12-03T15:28:40Z",
-      "updatedAt": "2026-12-20T04:48:28Z",
-      "topics": [
-        "android",
-        "compose-desktop",
-        "kotlin",
-        "linux",
-        "music-player",
-        "windows",
-        "youtube-music"
-      ]
-    },
-    {
-      "name": "portfolio",
-      "description": "",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-20T09:15:50Z",
-      "createdAt": "2026-08-10T06:04:41Z",
-      "updatedAt": "2026-12-18T07:28:23Z",
       "topics": []
     },
     {
@@ -126,42 +177,6 @@
         "owasp",
         "termux",
         "web-security"
-      ]
-    },
-    {
-      "name": "NP-Desktop",
-      "description": "Free, open-source streaming client for Windows, Linux and Android TV - YouTube and more, no ads, no account. Kotlin Multiplatform, Compose, libVLC, in-process SABR media relay. By Tauseef Khan.",
-      "language": "Java",
-      "stars": 2,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef666-ctrl.github.io/NP-Desktop/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
-      "pushedAt": "2026-12-13T13:37:20Z",
-      "createdAt": "2026-10-06T04:31:28Z",
-      "updatedAt": "2026-12-13T10:43:01Z",
-      "topics": [
-        "ad-free",
-        "android-tv",
-        "compose-desktop",
-        "compose-multiplatform",
-        "desktop-app",
-        "kotlin",
-        "kotlin-multiplatform",
-        "libre",
-        "linux",
-        "media-player",
-        "newpipe",
-        "np-desktop",
-        "open-source",
-        "privacy",
-        "streaming",
-        "video-player",
-        "vlc",
-        "windows",
-        "youtube",
-        "youtube-client"
       ]
     },
     {
@@ -510,12 +525,36 @@
   ],
   "latestCommits": [
     {
-      "sha": "842a6e9",
-      "message": "chore: refresh GitHub snapshot",
+      "sha": "0f89a77",
+      "message": "Add press motion layer with pointer, rail and view-transition polish",
       "repo": "portfolio",
       "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/842a6e93435b7bd77c703b53041dcd0c3a5a5b48",
-      "date": "2026-12-20T09:15:49Z"
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/0f89a774b5b801773b82063bbec16ed440cf84d5",
+      "date": "2026-12-22T09:03:08Z"
+    },
+    {
+      "sha": "faa7319",
+      "message": "feat(tv): ship separate Android TV app and release build",
+      "repo": "NP-Desktop",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
+      "url": "https://github.com/Tauseef666-ctrl/NP-Desktop/commit/faa73197a0cbf1571669cb537ce86322279f84fa",
+      "date": "2026-12-22T08:20:52Z"
+    },
+    {
+      "sha": "23fc7dc",
+      "message": "ci: sync Stylus docs from main repository",
+      "repo": "Tauseef666-ctrl.github.io",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl.github.io",
+      "url": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl.github.io/commit/23fc7dc953f6504032ee4560073dae47ffe5d976",
+      "date": "2026-12-21T15:40:38Z"
+    },
+    {
+      "sha": "v1.0.2",
+      "message": "Released Stylus v1.0.2",
+      "repo": "Stylus",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/Stylus",
+      "url": "https://github.com/Tauseef666-ctrl/Stylus",
+      "date": "2026-12-21T15:31:29Z"
     },
     {
       "sha": "2ff984d",
@@ -524,14 +563,6 @@
       "repoUrl": "https://github.com/Tauseef666-ctrl/cybersec-hub",
       "url": "https://github.com/Tauseef666-ctrl/cybersec-hub/commit/2ff984d973d36e9f7136234def8db083770c7e87",
       "date": "2026-12-14T03:34:35Z"
-    },
-    {
-      "sha": "959abd5",
-      "message": "chore(site): add the Search Console verification file and meta tag",
-      "repo": "NP-Desktop",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
-      "url": "https://github.com/Tauseef666-ctrl/NP-Desktop/commit/959abd58a40c31ec0f7cde40ef2f90b9668f1c18",
-      "date": "2026-12-13T13:37:17Z"
     },
     {
       "sha": "3c1b827",
@@ -566,28 +597,12 @@
       "date": "2026-12-07T18:23:00Z"
     },
     {
-      "sha": "",
-      "message": "Created branch linux-port",
-      "repo": "Trashpanda",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/Trashpanda",
-      "url": "https://github.com/Tauseef666-ctrl/Trashpanda",
-      "date": "2026-12-07T13:37:49Z"
-    },
-    {
       "sha": "cc0fe52",
       "message": "Redesign navigation and refresh research for December 2026",
       "repo": "PLANET-RESEARCH",
       "repoUrl": "https://github.com/Tauseef666-ctrl/PLANET-RESEARCH",
       "url": "https://github.com/Tauseef666-ctrl/PLANET-RESEARCH/commit/cc0fe5206ff65c66f3da70487d026e842dd05969",
       "date": "2026-12-07T12:31:42Z"
-    },
-    {
-      "sha": "060acbc",
-      "message": "feat(papers): add 2026 Applied Physics-I and DBMS PYQs from Telegram",
-      "repo": "2nd-year-lateral",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/2nd-year-lateral",
-      "url": "https://github.com/Tauseef666-ctrl/2nd-year-lateral/commit/060acbc70581025001cb0817b4840a5c36683be9",
-      "date": "2026-11-30T13:10:58Z"
     }
   ]
 }
