@@ -4,6 +4,35 @@ A hand-built print-sheet portfolio for Tauseef Khan, a web, Android, and desktop
 
 Live: **https://tauseef-khan.is-a.dev/**
 
+![Tauseef Khan portfolio live site above the fold](docs/screenshot.png)
+
+<p>
+  <a href="https://tauseef-khan.is-a.dev/"><img src="https://img.shields.io/badge/Live_site-tauseef--khan.is--a.dev-1f37e0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site"></a>
+  <a href="#60-second-quickstart"><img src="https://img.shields.io/badge/Run_locally-npm_ci_%26_npm_run_dev-121318?style=for-the-badge&logo=npm&logoColor=white" alt="Run locally"></a>
+  <a href="https://github.com/Tauseef666-ctrl/portfolio/issues/new"><img src="https://img.shields.io/badge/Report_bug-GitHub_issue-ff5b3a?style=for-the-badge&logo=github&logoColor=white" alt="Report bug"></a>
+</p>
+
+If this repo is useful as a reference, consider giving it a star: [Star Tauseef666-ctrl/portfolio on GitHub](https://github.com/Tauseef666-ctrl/portfolio).
+
+## Who it's for
+
+- Recruiters, hiring managers, and freelance clients who want to judge Tauseef's shipped work and contact him quickly — mostly on a phone from a shared link.
+- Developer collaborators who want to see the projects, source, releases, and the implementation behind the site.
+- Anyone looking for a small, dependency-light React + Vite portfolio reference that prerenders to static HTML and stays readable without JavaScript.
+
+## 60-second quickstart
+
+Requires Node 20.19+ or 22.12+ (Vite 8).
+
+```bash
+git clone https://github.com/Tauseef666-ctrl/portfolio.git
+cd portfolio
+npm ci
+npm run dev
+```
+
+Open the local URL Vite prints (default `http://localhost:5173/`). For a production check, run `npm run build && npm run preview`.
+
 ## Stack
 
 - React 19 + TypeScript
@@ -23,7 +52,7 @@ npm run lint     # oxlint
 npm run data:refresh  # refresh data/github.json from the GitHub API
 ```
 
-Node 20.19+ or 22.12+ is required by Vite 8.
+`npm run data:refresh` works unauthenticated within GitHub's rate limits; set `GITHUB_TOKEN` to use an authenticated request, as the daily workflow does.
 
 ## Edit content
 
@@ -63,6 +92,10 @@ scripts/
 .github/workflows/
   deploy.yml               builds and deploys to GitHub Pages on push to main
   refresh-github.yml       refreshes data/github.json daily and commits changes
+docs/
+  screenshot.png           real capture of the live site above the fold
+  social-preview.png       1280x640 banner for GitHub's repository social preview
+  GOOD_FIRST_ISSUES.md     starter issues for contributors
 public/
   certificates/            original certificate documents (10 PDF, 2 image)
   fonts/                   Bricolage Grotesque, Archivo, JetBrains Mono WOFF2 subsets
@@ -73,18 +106,22 @@ public/
   offline.html             offline fallback page
   robots.txt, sitemap.xml  crawler metadata
   favicon.svg, og.png      identity and social preview
+  CNAME                    custom domain for GitHub Pages
+  googlea05776b207cad67f.html  Google site verification file
 src/
   App.tsx                  page composition
+  main.tsx                 app entry and service-worker registration
+  entry-server.tsx         SSR entry used by the prerender step
+  index.css                design tokens, fields, dark mode, layout, motion, responsive rules
   components/              Ticker, Header, Hero, FeaturedWork, ArchiveWork, Services, Skills,
                            About, BuildLog, Credentials, Contact, Footer, Intro, LocalClock,
-                           PressCursor, motion helpers
+                           PressCursor, Status, ThemeToggle, CountUp, MagneticLink, SectionHead,
+                           ScrollProgress, Icons, motion helpers
   data/profile.ts          site copy, certificates, services, toolkit, build log
   hooks/                   theme, reveal, marquee pause, press motion (spotlight, parallax, tilt)
-  index.css                design tokens, fields, dark mode, layout, motion, responsive rules
   lib/github.ts            snapshot types, curated-repo filter, auto-listing, commits
   lib/projects.ts          typed loader for data/projects.json
   lib/links.ts             external-link helpers
-  main.tsx                 app entry and service-worker registration
 ```
 
 ## Motion and accessibility
@@ -111,6 +148,10 @@ Repository settings: **Settings → Pages → Source: GitHub Actions**. The refr
 workflow uses the default `GITHUB_TOKEN` with `contents: write` and commits
 `data/github.json` directly to `main` when it changes.
 
+Repository social preview is uploaded manually: **Settings → General → Social preview**
+→ upload `docs/social-preview.png` (1280x640). The live site's own Open Graph image is
+`public/og.png` (1200x630).
+
 ## Accuracy notes
 
 - No invented metrics, clients, testimonials, prices, or internship claims.
@@ -123,3 +164,7 @@ workflow uses the default `GITHUB_TOKEN` with `contents: write` and commits
 - Education is shown as BTEUP Diploma in Computer Science & Engineering, 3rd semester, lateral entry. The institution name, start year, and expected completion have not been supplied.
 - LinkedIn and email are current. The résumé is not published until a PDF is supplied.
 - All 12 original certificate files are preserved at their existing paths.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
