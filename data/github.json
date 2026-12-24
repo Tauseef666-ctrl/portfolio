@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T09:52:50.486Z",
+  "generatedAt": "2026-12-24T10:12:17.499Z",
   "user": {
     "login": "Tauseef666-ctrl",
-    "name": "Tauseef khan",
-    "bio": "A coder\r\n",
+    "name": "Tauseef Khan",
+    "bio": "Building web, Android and AI projects — TypeScript, Python, Java & Kotlin.",
     "location": null,
-    "blog": "https://tauseef666-ctrl.github.io/portfolio/",
+    "blog": "https://tauseef-khan.is-a.dev",
     "followers": 3,
     "publicRepos": 25,
     "createdAt": "2026-07-11T05:35:22Z",
@@ -17,6 +17,177 @@
     "projectRepos": 19
   },
   "repos": [
+    {
+      "name": "Tauseef666-ctrl",
+      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
+      "pushedAt": "2026-12-24T05:56:43Z",
+      "createdAt": "2026-08-30T15:08:32Z",
+      "updatedAt": "2026-09-14T04:37:35Z",
+      "topics": []
+    },
+    {
+      "name": "NP-Desktop",
+      "description": "Free, open-source streaming client for Windows, Linux and Android TV - YouTube and more, no ads, no account. Kotlin Multiplatform, Compose, libVLC, in-process SABR media relay. By Tauseef Khan.",
+      "language": "Kotlin",
+      "stars": 2,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef666-ctrl.github.io/NP-Desktop/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
+      "pushedAt": "2026-12-24T04:53:09Z",
+      "createdAt": "2026-10-06T04:31:28Z",
+      "updatedAt": "2026-12-22T09:21:05Z",
+      "topics": [
+        "ad-free",
+        "android-tv",
+        "compose-desktop",
+        "compose-multiplatform",
+        "desktop-app",
+        "kotlin",
+        "kotlin-multiplatform",
+        "libre",
+        "linux",
+        "media-player",
+        "newpipe",
+        "np-desktop",
+        "open-source",
+        "privacy",
+        "streaming",
+        "video-player",
+        "vlc",
+        "windows",
+        "youtube",
+        "youtube-client"
+      ]
+    },
+    {
+      "name": "Stylus",
+      "description": "A cross-platform YouTube Music client for Android, Linux and Windows",
+      "language": "Kotlin",
+      "stars": 1,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
+      "pushedAt": "2026-12-24T04:27:39Z",
+      "createdAt": "2026-12-03T15:28:40Z",
+      "updatedAt": "2026-12-24T04:27:29Z",
+      "topics": [
+        "android",
+        "compose-desktop",
+        "kotlin",
+        "linux",
+        "music-player",
+        "windows",
+        "youtube-music"
+      ]
+    },
+    {
+      "name": "ig-media",
+      "description": "Public media host for @tausii.codes Instagram posts and reels.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
+      "pushedAt": "2026-12-23T13:35:22Z",
+      "createdAt": "2026-12-09T18:52:30Z",
+      "updatedAt": "2026-12-23T08:14:51Z",
+      "topics": [
+        "instagram",
+        "media-host"
+      ]
+    },
+    {
+      "name": "evolve",
+      "description": "Gamified offline self-improvement todo app for Android: goals by category, XP, levels, streaks and weekly reports. Kotlin + Material 3.",
+      "language": "Kotlin",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/evolve",
+      "pushedAt": "2026-12-23T10:31:36Z",
+      "createdAt": "2026-07-13T13:57:54Z",
+      "updatedAt": "2026-12-23T10:31:39Z",
+      "topics": [
+        "android",
+        "gamification",
+        "habit-tracker",
+        "kotlin",
+        "material3",
+        "offline",
+        "productivity",
+        "self-improvement",
+        "streaks",
+        "todo"
+      ]
+    },
+    {
+      "name": "termagent",
+      "description": "AI-powered terminal coding agent for Node.js, Termux and ARMv7 Android: persistent sessions, tools, MCP, plugins, sub-agents and a responsive TUI.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "homepage": "https://tauseef666-ctrl.github.io/termagent/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/termagent",
+      "pushedAt": "2026-12-23T09:54:06Z",
+      "createdAt": "2026-11-12T09:49:38Z",
+      "updatedAt": "2026-12-23T09:53:56Z",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "android",
+        "armv7",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "nodejs",
+        "terminal",
+        "termux",
+        "tui",
+        "typescript"
+      ]
+    },
+    {
+      "name": "portfolio",
+      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "pushedAt": "2026-12-23T09:52:51Z",
+      "createdAt": "2026-08-10T06:04:41Z",
+      "updatedAt": "2026-12-23T08:29:10Z",
+      "topics": [
+        "github-pages",
+        "portfolio",
+        "pwa",
+        "react",
+        "static-site",
+        "typescript",
+        "vite"
+      ]
+    },
     {
       "name": "ropetyper",
       "description": "Ropetyper is an Android typing game to improve WPM and accuracy across difficulty levels, built with Java and Gradle. MIT licensed.",
@@ -247,29 +418,6 @@
       ]
     },
     {
-      "name": "portfolio",
-      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-23T08:29:12Z",
-      "createdAt": "2026-08-10T06:04:41Z",
-      "updatedAt": "2026-12-23T08:29:10Z",
-      "topics": [
-        "github-pages",
-        "portfolio",
-        "pwa",
-        "react",
-        "static-site",
-        "typescript",
-        "vite"
-      ]
-    },
-    {
       "name": "PLANET-RESEARCH",
       "description": "Interactive 3D solar system, exoplanet & NASA mission explorer — React, Three.js, TypeScript",
       "language": "TypeScript",
@@ -388,21 +536,6 @@
       ]
     },
     {
-      "name": "Tauseef666-ctrl",
-      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
-      "language": "",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-23T05:52:35Z",
-      "createdAt": "2026-08-30T15:08:32Z",
-      "updatedAt": "2026-09-14T04:37:35Z",
-      "topics": []
-    },
-    {
       "name": "2nd-year-lateral",
       "description": "BTEUP CSE study hub — official lateral-entry diploma syllabus (Foundation + Sem 3–6) mapped to click-to-play YouTube videos, verified one-shots, playlists, chapter notes with PDF export, labs and quizzes.",
       "language": "TypeScript",
@@ -433,83 +566,6 @@
       ]
     },
     {
-      "name": "NP-Desktop",
-      "description": "Free, open-source streaming client for Windows, Linux and Android TV - YouTube and more, no ads, no account. Kotlin Multiplatform, Compose, libVLC, in-process SABR media relay. By Tauseef Khan.",
-      "language": "Kotlin",
-      "stars": 2,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef666-ctrl.github.io/NP-Desktop/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
-      "pushedAt": "2026-12-23T05:26:12Z",
-      "createdAt": "2026-10-06T04:31:28Z",
-      "updatedAt": "2026-12-22T09:21:05Z",
-      "topics": [
-        "ad-free",
-        "android-tv",
-        "compose-desktop",
-        "compose-multiplatform",
-        "desktop-app",
-        "kotlin",
-        "kotlin-multiplatform",
-        "libre",
-        "linux",
-        "media-player",
-        "newpipe",
-        "np-desktop",
-        "open-source",
-        "privacy",
-        "streaming",
-        "video-player",
-        "vlc",
-        "windows",
-        "youtube",
-        "youtube-client"
-      ]
-    },
-    {
-      "name": "ig-media",
-      "description": "Public media host for @tausii.codes Instagram posts and reels.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
-      "pushedAt": "2026-12-22T16:05:44Z",
-      "createdAt": "2026-12-09T18:52:30Z",
-      "updatedAt": "2026-12-23T08:14:51Z",
-      "topics": [
-        "instagram",
-        "media-host"
-      ]
-    },
-    {
-      "name": "Stylus",
-      "description": "A cross-platform YouTube Music client for Android, Linux and Windows",
-      "language": "Kotlin",
-      "stars": 1,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "homepage": "https://tauseef666-ctrl.github.io/Stylus/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Stylus",
-      "pushedAt": "2026-12-21T15:33:43Z",
-      "createdAt": "2026-12-03T15:28:40Z",
-      "updatedAt": "2026-12-23T08:15:59Z",
-      "topics": [
-        "android",
-        "compose-desktop",
-        "kotlin",
-        "linux",
-        "music-player",
-        "windows",
-        "youtube-music"
-      ]
-    },
-    {
       "name": "Trashpanda",
       "description": "Windows cleaner for the AI-agent era. Eats your digital garbage. Leaves your files alone.",
       "language": "Kotlin",
@@ -532,28 +588,6 @@
         "kotlin",
         "system-cleaner",
         "windows"
-      ]
-    },
-    {
-      "name": "termagent",
-      "description": "AI-powered terminal coding agent built for speed, reliability, and low-resource environments.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/termagent",
-      "pushedAt": "2026-11-13T14:11:03Z",
-      "createdAt": "2026-11-12T09:49:38Z",
-      "updatedAt": "2026-12-23T08:18:21Z",
-      "topics": [
-        "ai",
-        "cli",
-        "coding-agent",
-        "nodejs",
-        "terminal",
-        "termux"
       ]
     },
     {
@@ -609,24 +643,41 @@
       "createdAt": "2026-08-10T13:42:56Z",
       "updatedAt": "2026-09-14T04:37:42Z",
       "topics": []
-    },
-    {
-      "name": "evolve",
-      "description": "A gamified todo app that reminds you to evolve as a human. Set goals, complete tasks, earn XP, level up.",
-      "language": "Kotlin",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/evolve",
-      "pushedAt": "2026-07-14T10:16:46Z",
-      "createdAt": "2026-07-13T13:57:54Z",
-      "updatedAt": "2026-08-20T06:49:15Z",
-      "topics": []
     }
   ],
   "latestCommits": [
+    {
+      "sha": "42da596",
+      "message": "fix(tv): stabilize settings, download retry and search state",
+      "repo": "NP-Desktop",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/NP-Desktop",
+      "url": "https://github.com/Tauseef666-ctrl/NP-Desktop/commit/42da5969dfa90e6536e6d61fbfe9f06888f4d21d",
+      "date": "2026-12-24T04:52:46Z"
+    },
+    {
+      "sha": "983f489",
+      "message": "docs: polish README with real screenshot, social preview and good first issues",
+      "repo": "evolve",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/evolve",
+      "url": "https://github.com/Tauseef666-ctrl/evolve/commit/983f4890941f74ee644592e308c90fc1a68ae3eb",
+      "date": "2026-12-23T10:31:33Z"
+    },
+    {
+      "sha": "v1.18.0",
+      "message": "Released TermAgent v1.18.0",
+      "repo": "termagent",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/termagent",
+      "url": "https://github.com/Tauseef666-ctrl/termagent",
+      "date": "2026-12-23T09:54:07Z"
+    },
+    {
+      "sha": "1c90e80",
+      "message": "chore: refresh GitHub snapshot",
+      "repo": "portfolio",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/1c90e80724553fd643ba306d6190bc19923e0697",
+      "date": "2026-12-23T09:52:50Z"
+    },
     {
       "sha": "v1.0.0",
       "message": "Released v1.0.0",
@@ -674,38 +725,6 @@
       "repoUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
       "url": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
       "date": "2026-12-23T09:16:38Z"
-    },
-    {
-      "sha": "a9a5459",
-      "message": "docs: polish README, add dashboard screenshot, social preview and good first issues",
-      "repo": "ibm-bob-devflow",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
-      "url": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow/commit/a9a5459c54b674af84203529f53d2aec03e3ab25",
-      "date": "2026-12-23T09:15:59Z"
-    },
-    {
-      "sha": "v1.0.0",
-      "message": "Released v1.0.0",
-      "repo": "btech-prep",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/btech-prep",
-      "url": "https://github.com/Tauseef666-ctrl/btech-prep",
-      "date": "2026-12-23T09:00:36Z"
-    },
-    {
-      "sha": "38600b9",
-      "message": "Polish README, add MIT license, screenshot, social preview, and good first issues",
-      "repo": "btech-prep",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/btech-prep",
-      "url": "https://github.com/Tauseef666-ctrl/btech-prep/commit/38600b9f96cb86c0cc524539b4c7ef48a6f0fde1",
-      "date": "2026-12-23T08:59:49Z"
-    },
-    {
-      "sha": "v1.0.0",
-      "message": "Released v1.0.0",
-      "repo": "CAT-PREP",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/CAT-PREP",
-      "url": "https://github.com/Tauseef666-ctrl/CAT-PREP",
-      "date": "2026-12-23T08:57:23Z"
     }
   ]
 }
