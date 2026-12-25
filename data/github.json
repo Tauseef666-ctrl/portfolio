@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:12:17.499Z",
+  "generatedAt": "2026-12-25T10:21:46.447Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef Khan",
@@ -27,10 +27,51 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-24T05:56:43Z",
+      "pushedAt": "2026-12-25T05:51:06Z",
       "createdAt": "2026-08-30T15:08:32Z",
       "updatedAt": "2026-09-14T04:37:35Z",
       "topics": []
+    },
+    {
+      "name": "ig-media",
+      "description": "Public media host for @tausii.codes Instagram posts and reels.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
+      "pushedAt": "2026-12-24T13:58:02Z",
+      "createdAt": "2026-12-09T18:52:30Z",
+      "updatedAt": "2026-12-23T08:14:51Z",
+      "topics": [
+        "instagram",
+        "media-host"
+      ]
+    },
+    {
+      "name": "portfolio",
+      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "pushedAt": "2026-12-24T10:12:18Z",
+      "createdAt": "2026-08-10T06:04:41Z",
+      "updatedAt": "2026-12-23T08:29:10Z",
+      "topics": [
+        "github-pages",
+        "portfolio",
+        "pwa",
+        "react",
+        "static-site",
+        "typescript",
+        "vite"
+      ]
     },
     {
       "name": "NP-Desktop",
@@ -92,24 +133,6 @@
       ]
     },
     {
-      "name": "ig-media",
-      "description": "Public media host for @tausii.codes Instagram posts and reels.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
-      "pushedAt": "2026-12-23T13:35:22Z",
-      "createdAt": "2026-12-09T18:52:30Z",
-      "updatedAt": "2026-12-23T08:14:51Z",
-      "topics": [
-        "instagram",
-        "media-host"
-      ]
-    },
-    {
       "name": "evolve",
       "description": "Gamified offline self-improvement todo app for Android: goals by category, XP, levels, streaks and weekly reports. Kotlin + Material 3.",
       "language": "Kotlin",
@@ -163,29 +186,6 @@
         "termux",
         "tui",
         "typescript"
-      ]
-    },
-    {
-      "name": "portfolio",
-      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-23T09:52:51Z",
-      "createdAt": "2026-08-10T06:04:41Z",
-      "updatedAt": "2026-12-23T08:29:10Z",
-      "topics": [
-        "github-pages",
-        "portfolio",
-        "pwa",
-        "react",
-        "static-site",
-        "typescript",
-        "vite"
       ]
     },
     {
@@ -647,6 +647,14 @@
   ],
   "latestCommits": [
     {
+      "sha": "1be8667",
+      "message": "chore: refresh GitHub snapshot",
+      "repo": "portfolio",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/1be8667dadf8bff476ffd78297b77330b897ca60",
+      "date": "2026-12-24T10:12:17Z"
+    },
+    {
       "sha": "42da596",
       "message": "fix(tv): stabilize settings, download retry and search state",
       "repo": "NP-Desktop",
@@ -669,14 +677,6 @@
       "repoUrl": "https://github.com/Tauseef666-ctrl/termagent",
       "url": "https://github.com/Tauseef666-ctrl/termagent",
       "date": "2026-12-23T09:54:07Z"
-    },
-    {
-      "sha": "1c90e80",
-      "message": "chore: refresh GitHub snapshot",
-      "repo": "portfolio",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/1c90e80724553fd643ba306d6190bc19923e0697",
-      "date": "2026-12-23T09:52:50Z"
     },
     {
       "sha": "v1.0.0",
