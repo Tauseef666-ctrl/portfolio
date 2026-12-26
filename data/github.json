@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:21:46.447Z",
+  "generatedAt": "2026-12-26T09:48:52.386Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef Khan",
@@ -7,16 +7,94 @@
     "location": null,
     "blog": "https://tauseef-khan.is-a.dev",
     "followers": 3,
-    "publicRepos": 25,
+    "publicRepos": 26,
     "createdAt": "2026-07-11T05:35:22Z",
     "htmlUrl": "https://github.com/Tauseef666-ctrl"
   },
   "totals": {
-    "publicRepos": 25,
-    "originalRepos": 21,
-    "projectRepos": 19
+    "publicRepos": 26,
+    "originalRepos": 22,
+    "projectRepos": 20
   },
   "repos": [
+    {
+      "name": "Phrasix",
+      "description": "Local-first prompt compiler: turns ordinary language into clear, structured AI-ready prompts.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://github.com/Tauseef666-ctrl/Phrasix#readme",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
+      "pushedAt": "2026-12-26T09:47:12Z",
+      "createdAt": "2026-12-25T12:42:41Z",
+      "updatedAt": "2026-12-26T06:49:17Z",
+      "topics": [
+        "agent-skills",
+        "cli",
+        "nodejs",
+        "prompt-compiler",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "name": "pyquest",
+      "description": "PyQuest: gamified, interactive Python for beginners — 24 chapters, in-browser code execution via Pyodide, offline progress, and an Android APK.",
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef666-ctrl.github.io/pyquest/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/pyquest",
+      "pushedAt": "2026-12-26T07:22:55Z",
+      "createdAt": "2026-07-11T07:14:48Z",
+      "updatedAt": "2026-12-23T06:20:29Z",
+      "topics": [
+        "android",
+        "beginners",
+        "capacitor",
+        "education",
+        "gamification",
+        "interactive",
+        "learning",
+        "offline",
+        "pwa",
+        "pyodide",
+        "pyquest",
+        "python",
+        "react",
+        "typescript",
+        "vite"
+      ]
+    },
+    {
+      "name": "ibm-bob-devflow",
+      "description": "DevFlow AI — IBM Bob 2.0 Hackathon release-readiness assistant: five Node.js analysis modules produce severity-ranked findings, a prioritized action plan, and a release readiness report.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 1,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://ibm-bob-devflow-tauseef666-ctrls-projects.vercel.app",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
+      "pushedAt": "2026-12-26T07:19:11Z",
+      "createdAt": "2026-09-25T17:52:34Z",
+      "updatedAt": "2026-12-23T09:16:20Z",
+      "topics": [
+        "ai",
+        "developer-tools",
+        "express",
+        "hackathon",
+        "ibm-bob",
+        "nodejs",
+        "react",
+        "release-readiness",
+        "static-analysis",
+        "vite"
+      ]
+    },
     {
       "name": "Tauseef666-ctrl",
       "description": "Developer dashboard - GitHub profile for Tauseef Khan",
@@ -27,7 +105,7 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-25T05:51:06Z",
+      "pushedAt": "2026-12-26T05:44:05Z",
       "createdAt": "2026-08-30T15:08:32Z",
       "updatedAt": "2026-09-14T04:37:35Z",
       "topics": []
@@ -42,7 +120,7 @@
       "archived": false,
       "homepage": "",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
-      "pushedAt": "2026-12-24T13:58:02Z",
+      "pushedAt": "2026-12-25T14:01:25Z",
       "createdAt": "2026-12-09T18:52:30Z",
       "updatedAt": "2026-12-23T08:14:51Z",
       "topics": [
@@ -60,7 +138,7 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev/",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-24T10:12:18Z",
+      "pushedAt": "2026-12-25T10:21:48Z",
       "createdAt": "2026-08-10T06:04:41Z",
       "updatedAt": "2026-12-23T08:29:10Z",
       "topics": [
@@ -293,32 +371,6 @@
       ]
     },
     {
-      "name": "ibm-bob-devflow",
-      "description": "DevFlow AI — IBM Bob 2.0 Hackathon release-readiness assistant: five Node.js analysis modules produce severity-ranked findings, a prioritized action plan, and a release readiness report.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 1,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://ibm-bob-devflow-tauseef666-ctrls-projects.vercel.app",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
-      "pushedAt": "2026-12-23T09:16:04Z",
-      "createdAt": "2026-09-25T17:52:34Z",
-      "updatedAt": "2026-12-23T09:16:20Z",
-      "topics": [
-        "ai",
-        "developer-tools",
-        "express",
-        "hackathon",
-        "ibm-bob",
-        "nodejs",
-        "react",
-        "release-readiness",
-        "static-analysis",
-        "vite"
-      ]
-    },
-    {
       "name": "btech-prep",
       "description": "Browser-only study tracker for B.Tech CSE entrance prep: 28 weighted chapters, personal to-do list, weekly study calendar, and JSON backup and friend comparison. No accounts or backend; progress stays in localStorage. Live at https://btech-prep.netlify.app/",
       "language": "JavaScript",
@@ -474,37 +526,6 @@
       ]
     },
     {
-      "name": "pyquest",
-      "description": "PyQuest: gamified, interactive Python for beginners — 24 chapters, in-browser code execution via Pyodide, offline progress, and an Android APK.",
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef666-ctrl.github.io/pyquest/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/pyquest",
-      "pushedAt": "2026-12-23T06:18:25Z",
-      "createdAt": "2026-07-11T07:14:48Z",
-      "updatedAt": "2026-12-23T06:20:29Z",
-      "topics": [
-        "android",
-        "beginners",
-        "capacitor",
-        "education",
-        "gamification",
-        "interactive",
-        "learning",
-        "offline",
-        "pwa",
-        "pyodide",
-        "pyquest",
-        "python",
-        "react",
-        "typescript",
-        "vite"
-      ]
-    },
-    {
       "name": "90-days-of-full-stack-developer",
       "description": "A complete 90-day full-stack curriculum: TypeScript, React 19, Next.js 16, Node, PostgreSQL, testing, security, Docker, and CI/CD — with daily lessons, projects, cheatsheets, and interview prep.",
       "language": "CSS",
@@ -647,12 +668,52 @@
   ],
   "latestCommits": [
     {
-      "sha": "1be8667",
+      "sha": "7bffbef",
+      "message": "chore: add release readiness checks and checklist",
+      "repo": "Phrasix",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
+      "url": "https://github.com/Tauseef666-ctrl/Phrasix/commit/7bffbefb05169b313363a5d983666dfc49e52306",
+      "date": "2026-12-26T09:45:04Z"
+    },
+    {
+      "sha": "v1.1.0",
+      "message": "Released PyQuest v1.1.0",
+      "repo": "pyquest",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/pyquest",
+      "url": "https://github.com/Tauseef666-ctrl/pyquest",
+      "date": "2026-12-26T07:22:55Z"
+    },
+    {
+      "sha": "cf829ec",
+      "message": "test(sample-project): cover the helpers module",
+      "repo": "ibm-bob-devflow",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
+      "url": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow/commit/cf829ec06ac5d62b88a0db45f604610192c7ac2c",
+      "date": "2026-12-26T07:19:03Z"
+    },
+    {
+      "sha": "650ab98",
+      "message": "feat: mobile-first design system, My Python playground, real progress insights and v1.1.0 Android build",
+      "repo": "pyquest",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/pyquest",
+      "url": "https://github.com/Tauseef666-ctrl/pyquest/commit/650ab98d822de4d33d76b0c7188ec78ac62c1c0d",
+      "date": "2026-12-26T07:16:48Z"
+    },
+    {
+      "sha": "",
+      "message": "Created branch main",
+      "repo": "Phrasix",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
+      "url": "https://github.com/Tauseef666-ctrl/Phrasix",
+      "date": "2026-12-25T12:52:11Z"
+    },
+    {
+      "sha": "23dcc0f",
       "message": "chore: refresh GitHub snapshot",
       "repo": "portfolio",
       "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/1be8667dadf8bff476ffd78297b77330b897ca60",
-      "date": "2026-12-24T10:12:17Z"
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/23dcc0f7af45d4e7ccf9a376f8b176ede07187a9",
+      "date": "2026-12-25T10:21:47Z"
     },
     {
       "sha": "42da596",
@@ -685,46 +746,6 @@
       "repoUrl": "https://github.com/Tauseef666-ctrl/edupath-ai",
       "url": "https://github.com/Tauseef666-ctrl/edupath-ai",
       "date": "2026-12-23T09:46:27Z"
-    },
-    {
-      "sha": "275cc19",
-      "message": "Polish README and add docs assets, starter issues",
-      "repo": "ropetyper",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/ropetyper",
-      "url": "https://github.com/Tauseef666-ctrl/ropetyper/commit/275cc1974fd5d60bbaf55893229e312958beb17b",
-      "date": "2026-12-23T09:27:58Z"
-    },
-    {
-      "sha": "7ea9202",
-      "message": "docs: polish README with live screenshot and contribution starters",
-      "repo": "edupath-ai",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/edupath-ai",
-      "url": "https://github.com/Tauseef666-ctrl/edupath-ai/commit/7ea9202c0bc57ed7233d769e711d6c966cfabdfd",
-      "date": "2026-12-23T09:26:17Z"
-    },
-    {
-      "sha": "4fb6481",
-      "message": "docs: place app screenshot above the fold in README",
-      "repo": "Chrono-study",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/Chrono-study",
-      "url": "https://github.com/Tauseef666-ctrl/Chrono-study/commit/4fb6481cf3b1d5eeb6ea0aef29a07f57e55384bc",
-      "date": "2026-12-23T09:19:43Z"
-    },
-    {
-      "sha": "dbb2e6d",
-      "message": "docs: polish README, add MIT license, social preview and starter issues",
-      "repo": "Noorul-Quran",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/Noorul-Quran",
-      "url": "https://github.com/Tauseef666-ctrl/Noorul-Quran/commit/dbb2e6dd86eb84f670bb913ecd87591578fd6cdd",
-      "date": "2026-12-23T09:18:35Z"
-    },
-    {
-      "sha": "v1.0.0",
-      "message": "Released v1.0.0",
-      "repo": "ibm-bob-devflow",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
-      "url": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
-      "date": "2026-12-23T09:16:38Z"
     }
   ]
 }
