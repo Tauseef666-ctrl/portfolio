@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:09:23.543Z",
+  "generatedAt": "2026-12-28T11:16:57.931Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef Khan",
@@ -18,67 +18,24 @@
   },
   "repos": [
     {
-      "name": "Tauseef666-ctrl",
-      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
-      "language": "",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-27T05:34:55Z",
-      "createdAt": "2026-08-30T15:08:32Z",
-      "updatedAt": "2026-09-14T04:37:35Z",
-      "topics": []
-    },
-    {
       "name": "Phrasix",
       "description": "Local-first prompt compiler: turns ordinary language into clear, structured AI-ready prompts.",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "fork": false,
       "archived": false,
       "homepage": "https://github.com/Tauseef666-ctrl/Phrasix#readme",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
-      "pushedAt": "2026-12-26T17:20:56Z",
+      "pushedAt": "2026-12-28T07:05:57Z",
       "createdAt": "2026-12-25T12:42:41Z",
-      "updatedAt": "2026-12-26T06:49:17Z",
+      "updatedAt": "2026-12-28T08:55:50Z",
       "topics": [
         "agent-skills",
         "cli",
         "nodejs",
         "prompt-compiler",
         "prompt-engineering"
-      ]
-    },
-    {
-      "name": "PLANET-RESEARCH",
-      "description": "Interactive 3D solar system, exoplanet & NASA mission explorer — React, Three.js, TypeScript",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 4,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://planet-research.vercel.app",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/PLANET-RESEARCH",
-      "pushedAt": "2026-12-26T11:30:10Z",
-      "createdAt": "2026-08-20T13:38:31Z",
-      "updatedAt": "2026-12-23T06:31:42Z",
-      "topics": [
-        "3d",
-        "astronomy",
-        "education",
-        "exoplanets",
-        "nasa",
-        "react",
-        "solar-system",
-        "space",
-        "threejs",
-        "typescript",
-        "visualization",
-        "webgl"
       ]
     },
     {
@@ -91,35 +48,12 @@
       "archived": false,
       "homepage": "",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
-      "pushedAt": "2026-12-26T11:28:29Z",
+      "pushedAt": "2026-12-28T06:27:04Z",
       "createdAt": "2026-12-09T18:52:30Z",
       "updatedAt": "2026-12-23T08:14:51Z",
       "topics": [
         "instagram",
         "media-host"
-      ]
-    },
-    {
-      "name": "portfolio",
-      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-26T09:48:53Z",
-      "createdAt": "2026-08-10T06:04:41Z",
-      "updatedAt": "2026-12-23T08:29:10Z",
-      "topics": [
-        "github-pages",
-        "portfolio",
-        "pwa",
-        "react",
-        "static-site",
-        "typescript",
-        "vite"
       ]
     },
     {
@@ -132,7 +66,7 @@
       "archived": false,
       "homepage": "https://tauseef666-ctrl.github.io/pyquest/",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/pyquest",
-      "pushedAt": "2026-12-26T07:22:55Z",
+      "pushedAt": "2026-12-28T06:21:58Z",
       "createdAt": "2026-07-11T07:14:48Z",
       "updatedAt": "2026-12-23T06:20:29Z",
       "topics": [
@@ -151,6 +85,72 @@
         "react",
         "typescript",
         "vite"
+      ]
+    },
+    {
+      "name": "Tauseef666-ctrl",
+      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
+      "pushedAt": "2026-12-28T06:10:38Z",
+      "createdAt": "2026-08-30T15:08:32Z",
+      "updatedAt": "2026-09-14T04:37:35Z",
+      "topics": []
+    },
+    {
+      "name": "portfolio",
+      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "pushedAt": "2026-12-27T10:09:25Z",
+      "createdAt": "2026-08-10T06:04:41Z",
+      "updatedAt": "2026-12-23T08:29:10Z",
+      "topics": [
+        "github-pages",
+        "portfolio",
+        "pwa",
+        "react",
+        "static-site",
+        "typescript",
+        "vite"
+      ]
+    },
+    {
+      "name": "PLANET-RESEARCH",
+      "description": "Interactive 3D solar system, exoplanet & NASA mission explorer — React, Three.js, TypeScript",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 4,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://planet-research.vercel.app",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/PLANET-RESEARCH",
+      "pushedAt": "2026-12-26T11:30:10Z",
+      "createdAt": "2026-08-20T13:38:31Z",
+      "updatedAt": "2026-12-27T13:49:23Z",
+      "topics": [
+        "3d",
+        "astronomy",
+        "education",
+        "exoplanets",
+        "nasa",
+        "react",
+        "solar-system",
+        "space",
+        "threejs",
+        "typescript",
+        "visualization",
+        "webgl"
       ]
     },
     {
@@ -668,12 +668,36 @@
   ],
   "latestCommits": [
     {
-      "sha": "dcf2f1a",
-      "message": "feat: add layer level setting and record real-model planner verification",
+      "sha": "0774698",
+      "message": "chore: finalize Phrasix brand and trusted-publish release",
       "repo": "Phrasix",
       "repoUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
-      "url": "https://github.com/Tauseef666-ctrl/Phrasix/commit/dcf2f1a34ae6fa27a7c1e8a544f705bbb3db8548",
-      "date": "2026-12-26T17:20:49Z"
+      "url": "https://github.com/Tauseef666-ctrl/Phrasix/commit/077469817b75db28f57d19a45427b3f6f54cc89f",
+      "date": "2026-12-28T07:05:55Z"
+    },
+    {
+      "sha": "v2.0.0",
+      "message": "Released PyQuest v2.0.0",
+      "repo": "pyquest",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/pyquest",
+      "url": "https://github.com/Tauseef666-ctrl/pyquest",
+      "date": "2026-12-28T06:21:59Z"
+    },
+    {
+      "sha": "1d18ba1",
+      "message": "Release PyQuest v2.0.0",
+      "repo": "pyquest",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/pyquest",
+      "url": "https://github.com/Tauseef666-ctrl/pyquest/commit/1d18ba150b9e14af83186f11980865d84d27e060",
+      "date": "2026-12-28T06:16:56Z"
+    },
+    {
+      "sha": "8ed0381",
+      "message": "chore: refresh GitHub snapshot",
+      "repo": "portfolio",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/8ed038105f4867b6f2020a89d2e41da3f6a9d22c",
+      "date": "2026-12-27T10:09:23Z"
     },
     {
       "sha": "93097b9",
@@ -692,14 +716,6 @@
       "date": "2026-12-26T11:16:15Z"
     },
     {
-      "sha": "c026d54",
-      "message": "chore: refresh GitHub snapshot",
-      "repo": "portfolio",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/c026d54b7bfd97a6985dfa3490850568ba3d4024",
-      "date": "2026-12-26T09:48:52Z"
-    },
-    {
       "sha": "v1.1.0",
       "message": "Released PyQuest v1.1.0",
       "repo": "pyquest",
@@ -714,22 +730,6 @@
       "repoUrl": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow",
       "url": "https://github.com/Tauseef666-ctrl/ibm-bob-devflow/commit/cf829ec06ac5d62b88a0db45f604610192c7ac2c",
       "date": "2026-12-26T07:19:03Z"
-    },
-    {
-      "sha": "650ab98",
-      "message": "feat: mobile-first design system, My Python playground, real progress insights and v1.1.0 Android build",
-      "repo": "pyquest",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/pyquest",
-      "url": "https://github.com/Tauseef666-ctrl/pyquest/commit/650ab98d822de4d33d76b0c7188ec78ac62c1c0d",
-      "date": "2026-12-26T07:16:48Z"
-    },
-    {
-      "sha": "",
-      "message": "Created branch main",
-      "repo": "Phrasix",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
-      "url": "https://github.com/Tauseef666-ctrl/Phrasix",
-      "date": "2026-12-25T12:52:11Z"
     },
     {
       "sha": "42da596",
