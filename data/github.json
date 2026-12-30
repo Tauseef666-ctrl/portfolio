@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:50:12.825Z",
+  "generatedAt": "2026-12-30T10:38:36.499Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef Khan",
@@ -17,6 +17,44 @@
     "projectRepos": 20
   },
   "repos": [
+    {
+      "name": "Tauseef666-ctrl",
+      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
+      "pushedAt": "2026-12-30T06:08:12Z",
+      "createdAt": "2026-08-30T15:08:32Z",
+      "updatedAt": "2026-09-14T04:37:35Z",
+      "topics": []
+    },
+    {
+      "name": "portfolio",
+      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "https://tauseef-khan.is-a.dev/",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "pushedAt": "2026-12-29T10:50:13Z",
+      "createdAt": "2026-08-10T06:04:41Z",
+      "updatedAt": "2026-12-23T08:29:10Z",
+      "topics": [
+        "github-pages",
+        "portfolio",
+        "pwa",
+        "react",
+        "static-site",
+        "typescript",
+        "vite"
+      ]
+    },
     {
       "name": "Phrasix",
       "description": "Local-first prompt compiler: turns ordinary language into clear, structured AI-ready prompts.",
@@ -41,44 +79,6 @@
         "prompt-compiler",
         "prompt-engineering",
         "typescript"
-      ]
-    },
-    {
-      "name": "Tauseef666-ctrl",
-      "description": "Developer dashboard - GitHub profile for Tauseef Khan",
-      "language": "",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-29T06:58:39Z",
-      "createdAt": "2026-08-30T15:08:32Z",
-      "updatedAt": "2026-09-14T04:37:35Z",
-      "topics": []
-    },
-    {
-      "name": "portfolio",
-      "description": "Portfolio of Tauseef Khan — web, Android, and desktop projects. React 19 + TypeScript + Vite 8 static site with prerender, PWA, and daily GitHub snapshot refresh.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "https://tauseef-khan.is-a.dev/",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-28T11:16:59Z",
-      "createdAt": "2026-08-10T06:04:41Z",
-      "updatedAt": "2026-12-23T08:29:10Z",
-      "topics": [
-        "github-pages",
-        "portfolio",
-        "pwa",
-        "react",
-        "static-site",
-        "typescript",
-        "vite"
       ]
     },
     {
@@ -673,20 +673,20 @@
   ],
   "latestCommits": [
     {
+      "sha": "d644609",
+      "message": "chore: refresh GitHub snapshot",
+      "repo": "portfolio",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/d644609e241d59e719b475d13d496560d83cab2e",
+      "date": "2026-12-29T10:50:12Z"
+    },
+    {
       "sha": "82584f0",
       "message": "chore: add NOTICE copyright attribution",
       "repo": "Phrasix",
       "repoUrl": "https://github.com/Tauseef666-ctrl/Phrasix",
       "url": "https://github.com/Tauseef666-ctrl/Phrasix/commit/82584f0176ca35a85e26e27f8720d886da7e7aac",
       "date": "2026-12-29T08:29:41Z"
-    },
-    {
-      "sha": "cea144e",
-      "message": "chore: refresh GitHub snapshot",
-      "repo": "portfolio",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/cea144ec7677d1ccc8f66f6b4056b1244991bdd9",
-      "date": "2026-12-28T11:16:58Z"
     },
     {
       "sha": "v2.0.0",
@@ -721,14 +721,6 @@
       "date": "2026-12-26T11:16:15Z"
     },
     {
-      "sha": "v1.1.0",
-      "message": "Released PyQuest v1.1.0",
-      "repo": "pyquest",
-      "repoUrl": "https://github.com/Tauseef666-ctrl/pyquest",
-      "url": "https://github.com/Tauseef666-ctrl/pyquest",
-      "date": "2026-12-26T07:22:55Z"
-    },
-    {
       "sha": "cf829ec",
       "message": "test(sample-project): cover the helpers module",
       "repo": "ibm-bob-devflow",
@@ -751,6 +743,14 @@
       "repoUrl": "https://github.com/Tauseef666-ctrl/evolve",
       "url": "https://github.com/Tauseef666-ctrl/evolve/commit/983f4890941f74ee644592e308c90fc1a68ae3eb",
       "date": "2026-12-23T10:31:33Z"
+    },
+    {
+      "sha": "275cc19",
+      "message": "Polish README and add docs assets, starter issues",
+      "repo": "ropetyper",
+      "repoUrl": "https://github.com/Tauseef666-ctrl/ropetyper",
+      "url": "https://github.com/Tauseef666-ctrl/ropetyper/commit/275cc1974fd5d60bbaf55893229e312958beb17b",
+      "date": "2026-12-23T09:27:58Z"
     }
   ]
 }
