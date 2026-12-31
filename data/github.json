@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:38:36.499Z",
+  "generatedAt": "2026-12-31T10:42:21.570Z",
   "user": {
     "login": "Tauseef666-ctrl",
     "name": "Tauseef Khan",
@@ -27,10 +27,28 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/Tauseef666-ctrl",
-      "pushedAt": "2026-12-30T06:08:12Z",
+      "pushedAt": "2026-12-31T06:07:12Z",
       "createdAt": "2026-08-30T15:08:32Z",
       "updatedAt": "2026-09-14T04:37:35Z",
       "topics": []
+    },
+    {
+      "name": "ig-media",
+      "description": "Public media host for @tausii.codes Instagram posts and reels.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "homepage": "",
+      "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
+      "pushedAt": "2026-12-30T13:32:14Z",
+      "createdAt": "2026-12-09T18:52:30Z",
+      "updatedAt": "2026-12-23T08:14:51Z",
+      "topics": [
+        "instagram",
+        "media-host"
+      ]
     },
     {
       "name": "portfolio",
@@ -42,7 +60,7 @@
       "archived": false,
       "homepage": "https://tauseef-khan.is-a.dev/",
       "htmlUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "pushedAt": "2026-12-29T10:50:13Z",
+      "pushedAt": "2026-12-30T10:38:37Z",
       "createdAt": "2026-08-10T06:04:41Z",
       "updatedAt": "2026-12-23T08:29:10Z",
       "topics": [
@@ -79,24 +97,6 @@
         "prompt-compiler",
         "prompt-engineering",
         "typescript"
-      ]
-    },
-    {
-      "name": "ig-media",
-      "description": "Public media host for @tausii.codes Instagram posts and reels.",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "homepage": "",
-      "htmlUrl": "https://github.com/Tauseef666-ctrl/ig-media",
-      "pushedAt": "2026-12-28T06:27:04Z",
-      "createdAt": "2026-12-09T18:52:30Z",
-      "updatedAt": "2026-12-23T08:14:51Z",
-      "topics": [
-        "instagram",
-        "media-host"
       ]
     },
     {
@@ -189,7 +189,7 @@
       "description": "Free, open-source streaming client for Windows, Linux and Android TV - YouTube and more, no ads, no account. Kotlin Multiplatform, Compose, libVLC, in-process SABR media relay. By Tauseef Khan.",
       "language": "Kotlin",
       "stars": 3,
-      "forks": 0,
+      "forks": 1,
       "fork": false,
       "archived": false,
       "homepage": "https://tauseef666-ctrl.github.io/NP-Desktop/",
@@ -673,12 +673,12 @@
   ],
   "latestCommits": [
     {
-      "sha": "d644609",
+      "sha": "f1874b3",
       "message": "chore: refresh GitHub snapshot",
       "repo": "portfolio",
       "repoUrl": "https://github.com/Tauseef666-ctrl/portfolio",
-      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/d644609e241d59e719b475d13d496560d83cab2e",
-      "date": "2026-12-29T10:50:12Z"
+      "url": "https://github.com/Tauseef666-ctrl/portfolio/commit/f1874b38fca5bc0858b7490899c2c869888b6433",
+      "date": "2026-12-30T10:38:36Z"
     },
     {
       "sha": "82584f0",
