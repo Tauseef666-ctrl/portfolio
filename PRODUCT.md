@@ -34,7 +34,7 @@ Visitors arrive from a résumé, GitHub, LinkedIn, or a direct share. They scan 
 - Live GitHub snapshot in `data/github.json`; never invent metrics, clients, testimonials, prices, or an internship.
 - Real screenshots in browser/phone frames; Python Learn App is APK-first because it has no web demo.
 - Dark mode and reduced-motion support are required. Touch targets at least 48px on mobile, WCAG AA contrast, keyboard-friendly.
-- Certificates: 12 preserved files (10 PDF, 1 PNG, 1 JPG) at existing paths; BTEUP Diploma CSE education line included.
+- Certificates: 13 preserved files (11 PDF, 1 PNG, 1 JPG) at existing paths; BTEUP Diploma CSE education line included.
 - External links and project names are verified against live repositories/pages. CAT Command is repository-only because its Vercel demo returns 404.
 - Undecided / awaited from owner: résumé file, education institution name and start/expected years, GitHub contributions count (needs a read-only PAT).
 - Keep the existing CSS/lightweight JS stack; no GSAP or animation libraries. Initial JS under 150 KB gzip and animation JS under 60 KB gzip.
@@ -50,7 +50,7 @@ Visitors arrive from a résumé, GitHub, LinkedIn, or a direct share. They scan 
 
 - Real project screenshots in `public/projects/screens/` for Space Research Platform, CyberSec Hub, Noorul Quran, and a terminal cover for Python Learn App.
 - Current copy, project data, and links in `src/data/profile.ts`, `data/projects.json`, and `data/github.json`.
-- 12 certificate files in `public/certificates/`.
+- 13 certificate files in `public/certificates/`.
 - Live site at `https://tauseef-khan.is-a.dev/`; GitHub Pages workflow in `.github/workflows/deploy.yml`.
 
 ## Product Principles
