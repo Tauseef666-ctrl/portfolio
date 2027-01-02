@@ -97,7 +97,7 @@ docs/
   social-preview.png       1280x640 banner for GitHub's repository social preview
   GOOD_FIRST_ISSUES.md     starter issues for contributors
 public/
-  certificates/            original certificate documents (10 PDF, 2 image)
+  certificates/            original certificate documents (11 PDF, 2 image)
   fonts/                   Bricolage Grotesque, Archivo, JetBrains Mono WOFF2 subsets
   icons/                   PWA icons (192, 512, maskable, Apple touch)
   projects/                project preview images and real screenshots
@@ -163,7 +163,7 @@ Repository social preview is uploaded manually: **Settings → General → Socia
 - Original project repository counts exclude forks, the profile repo, `ig-media`, and `register`.
 - Education is shown as BTEUP Diploma in Computer Science & Engineering, 3rd semester, lateral entry. The institution name, start year, and expected completion have not been supplied.
 - LinkedIn and email are current. The résumé is not published until a PDF is supplied.
-- All 12 original certificate files are preserved at their existing paths.
+- All 13 original certificate files are preserved at their existing paths.
 
 ## License
 

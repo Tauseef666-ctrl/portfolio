@@ -412,6 +412,16 @@ export const certificates: Certificate[] = [
     file: "certificates/green-skills.pdf",
     skills: ["Sustainability"],
   },
+  {
+    id: "ibm-precise-prompts",
+    title: "Craft Precise Prompts for AI Models",
+    issuer: "IBM SkillsBuild",
+    date: "Jan 2027",
+    type: "AI",
+    file: "certificates/ibm-skillsbuild-craft-precise-prompts.pdf",
+    verify: "https://www.credly.com/go/STQNVqHy",
+    skills: ["Prompt Engineering", "AI"],
+  },
 ];
 
 export const services = [
